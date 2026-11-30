@@ -12,7 +12,7 @@
         {
           "rank": 2,
           "guild": "Breadfish",
-          "value": 513
+          "value": 571
         },
         {
           "rank": 3,
@@ -26,28 +26,28 @@
         },
         {
           "rank": 5,
-          "guild": "Smokethorn",
-          "value": 111
+          "guild": "H\u026a\u0262\u029cF\u1d0f\u0280\u1d07s\u1d1b",
+          "value": 109
         },
         {
           "rank": 6,
-          "guild": "H\u026a\u0262\u029cF\u1d0f\u0280\u1d07s\u1d1b",
-          "value": 110
+          "guild": "Smokethorn",
+          "value": 109
         },
         {
           "rank": 7,
           "guild": "Midnight Sky",
-          "value": 59
+          "value": 60
         },
         {
           "rank": 8,
-          "guild": "Crow Police",
+          "guild": "Strawbunnies",
           "value": 48
         },
         {
           "rank": 9,
-          "guild": "Strawbunnies",
-          "value": 48
+          "guild": "Crow Police",
+          "value": 46
         },
         {
           "rank": 10,
@@ -57,7 +57,7 @@
         {
           "rank": 11,
           "guild": "RuinedWaffle",
-          "value": 33
+          "value": 34
         },
         {
           "rank": 12,
@@ -176,18 +176,18 @@
         },
         {
           "rank": 35,
-          "guild": "Serenity",
+          "guild": "Ashryver",
           "value": 5
         },
         {
           "rank": 36,
-          "guild": "Ashryver",
-          "value": 4
+          "guild": "Exodia",
+          "value": 5
         },
         {
           "rank": 37,
-          "guild": "Exodia",
-          "value": 4
+          "guild": "Serenity",
+          "value": 5
         },
         {
           "rank": 38,
@@ -331,92 +331,92 @@
         },
         {
           "rank": 66,
-          "guild": "Witch Hazel",
+          "guild": "Vixens",
           "value": 2
         },
         {
           "rank": 67,
-          "guild": "Yaaas Queen",
+          "guild": "Witch Hazel",
           "value": 2
         },
         {
           "rank": 68,
-          "guild": "meal",
+          "guild": "Yaaas Queen",
           "value": 2
         },
         {
           "rank": 69,
+          "guild": "meal",
+          "value": 2
+        },
+        {
+          "rank": 70,
           "guild": "ARTEMIS",
           "value": 1
         },
         {
-          "rank": 70,
+          "rank": 71,
           "guild": "Anelisse",
           "value": 1
         },
         {
-          "rank": 71,
+          "rank": 72,
           "guild": "Camp Bushido",
           "value": 1
         },
         {
-          "rank": 72,
+          "rank": 73,
           "guild": "Coconuts",
           "value": 1
         },
         {
-          "rank": 73,
+          "rank": 74,
           "guild": "Crunchy Taco",
           "value": 1
         },
         {
-          "rank": 74,
+          "rank": 75,
           "guild": "Crystalli",
           "value": 1
         },
         {
-          "rank": 75,
+          "rank": 76,
           "guild": "CubbyNeko",
           "value": 1
         },
         {
-          "rank": 76,
+          "rank": 77,
           "guild": "DragonsLayer",
           "value": 1
         },
         {
-          "rank": 77,
+          "rank": 78,
           "guild": "EL Kingdom 2",
           "value": 1
         },
         {
-          "rank": 78,
+          "rank": 79,
           "guild": "FELINE FEVER",
           "value": 1
         },
         {
-          "rank": 79,
+          "rank": 80,
           "guild": "Gear5Momo",
           "value": 1
         },
         {
-          "rank": 80,
+          "rank": 81,
           "guild": "Gemmy",
           "value": 1
         },
         {
-          "rank": 81,
+          "rank": 82,
           "guild": "HAPPINESS 2",
           "value": 1
         },
         {
-          "rank": 82,
-          "guild": "Idfc",
-          "value": 1
-        },
-        {
           "rank": 83,
-          "guild": "Lilithlandya",
+          "guild": "Idfc",
           "value": 1
         },
         {
@@ -542,7 +542,7 @@
         {
           "rank": 2,
           "guild": "Breadfish",
-          "value": 382
+          "value": 401
         },
         {
           "rank": 3,
@@ -557,7 +557,7 @@
         {
           "rank": 5,
           "guild": "Capital",
-          "value": 38
+          "value": 37
         },
         {
           "rank": 6,
@@ -587,7 +587,7 @@
         {
           "rank": 11,
           "guild": "RuinedWaffle",
-          "value": 11
+          "value": 12
         },
         {
           "rank": 12,
@@ -636,8 +636,8 @@
         },
         {
           "rank": 21,
-          "guild": "XoXo",
-          "value": 3
+          "guild": "Ashryver",
+          "value": 2
         },
         {
           "rank": 22,
@@ -651,32 +651,32 @@
         },
         {
           "rank": 24,
+          "guild": "XoXo",
+          "value": 2
+        },
+        {
+          "rank": 25,
           "guild": "ANTHOS",
           "value": 1
         },
         {
-          "rank": 25,
+          "rank": 26,
           "guild": "Ad Meliora",
           "value": 1
         },
         {
-          "rank": 26,
+          "rank": 27,
           "guild": "Andorinhas",
           "value": 1
         },
         {
-          "rank": 27,
+          "rank": 28,
           "guild": "Anelisse",
           "value": 1
         },
         {
-          "rank": 28,
-          "guild": "Angel Stars",
-          "value": 1
-        },
-        {
           "rank": 29,
-          "guild": "Ashryver",
+          "guild": "Angel Stars",
           "value": 1
         },
         {
@@ -781,31 +781,36 @@
         },
         {
           "rank": 50,
-          "guild": "Waterfall",
+          "guild": "Vixens",
           "value": 1
         },
         {
           "rank": 51,
-          "guild": "Yondu",
+          "guild": "Waterfall",
           "value": 1
         },
         {
           "rank": 52,
-          "guild": "astrokiwi",
+          "guild": "Yondu",
           "value": 1
         },
         {
           "rank": 53,
-          "guild": "blossoms",
+          "guild": "astrokiwi",
           "value": 1
         },
         {
           "rank": 54,
-          "guild": "meal",
+          "guild": "blossoms",
           "value": 1
         },
         {
           "rank": 55,
+          "guild": "meal",
+          "value": 1
+        },
+        {
+          "rank": 56,
           "guild": "\u03b1q\u03c5\u03b5\u2113\u03b1rr\u03b5",
           "value": 1
         }
@@ -817,22 +822,22 @@
         {
           "rank": 1,
           "guild": "Welton Glade",
-          "value": 271
+          "value": 272
         },
         {
           "rank": 2,
           "guild": "Breadfish",
-          "value": 172
+          "value": 171
         },
         {
           "rank": 3,
           "guild": "HIGHGARDEN",
-          "value": 121
+          "value": 122
         },
         {
           "rank": 4,
           "guild": "H\u026a\u0262\u029cF\u1d0f\u0280\u1d07s\u1d1b",
-          "value": 48
+          "value": 46
         },
         {
           "rank": 5,
@@ -921,11 +926,16 @@
         },
         {
           "rank": 22,
-          "guild": "XoXo",
+          "guild": "Vixens",
           "value": 1
         },
         {
           "rank": 23,
+          "guild": "XoXo",
+          "value": 1
+        },
+        {
+          "rank": 24,
           "guild": "astrokiwi",
           "value": 1
         }
@@ -937,7 +947,7 @@
         {
           "rank": 1,
           "guild": "Welton Glade",
-          "value": 75
+          "value": 76
         },
         {
           "rank": 2,
@@ -972,17 +982,17 @@
         {
           "rank": 1,
           "guild": "Welton Glade",
-          "value": 85097782
+          "value": 85073991
         },
         {
           "rank": 2,
           "guild": "Breadfish",
-          "value": 70220494
+          "value": 78027141
         },
         {
           "rank": 3,
           "guild": "HIGHGARDEN",
-          "value": 30894936
+          "value": 30903972
         },
         {
           "rank": 4,
@@ -992,27 +1002,27 @@
         {
           "rank": 5,
           "guild": "H\u026a\u0262\u029cF\u1d0f\u0280\u1d07s\u1d1b",
-          "value": 15319271
+          "value": 15200764
         },
         {
           "rank": 6,
           "guild": "Smokethorn",
-          "value": 14437549
+          "value": 14170022
         },
         {
           "rank": 7,
           "guild": "Midnight Sky",
-          "value": 7970801
+          "value": 8094554
         },
         {
           "rank": 8,
-          "guild": "Crow Police",
-          "value": 6469568
+          "guild": "Strawbunnies",
+          "value": 6393845
         },
         {
           "rank": 9,
-          "guild": "Strawbunnies",
-          "value": 6393845
+          "guild": "Crow Police",
+          "value": 6223339
         },
         {
           "rank": 10,
@@ -1022,7 +1032,7 @@
         {
           "rank": 11,
           "guild": "RuinedWaffle",
-          "value": 4385746
+          "value": 4503318
         },
         {
           "rank": 12,
@@ -1136,33 +1146,33 @@
         },
         {
           "rank": 34,
+          "guild": "Ashryver",
+          "value": 789618
+        },
+        {
+          "rank": 35,
           "guild": "PapoteMalot3",
           "value": 778298
         },
         {
-          "rank": 35,
+          "rank": 36,
           "guild": "Serenity",
           "value": 691865
         },
         {
-          "rank": 36,
-          "guild": "Ashryver",
-          "value": 626362
+          "rank": 37,
+          "guild": "Exodia",
+          "value": 652305
         },
         {
-          "rank": 37,
+          "rank": 38,
           "guild": "astrokiwi",
           "value": 569476
         },
         {
-          "rank": 38,
+          "rank": 39,
           "guild": "Seamrialhy",
           "value": 561374
-        },
-        {
-          "rank": 39,
-          "guild": "Exodia",
-          "value": 526177
         },
         {
           "rank": 40,
@@ -1251,103 +1261,103 @@
         },
         {
           "rank": 57,
+          "guild": "Vixens",
+          "value": 281497
+        },
+        {
+          "rank": 58,
           "guild": "STARburst",
           "value": 271218
         },
         {
-          "rank": 58,
+          "rank": 59,
           "guild": "Witch Hazel",
           "value": 266635
         },
         {
-          "rank": 59,
+          "rank": 60,
           "guild": "PATD",
           "value": 264700
         },
         {
-          "rank": 60,
+          "rank": 61,
           "guild": "DEVOID",
           "value": 259980
         },
         {
-          "rank": 61,
+          "rank": 62,
           "guild": "RubyNoir",
           "value": 258785
         },
         {
-          "rank": 62,
+          "rank": 63,
           "guild": "LOVELYNIKKI",
           "value": 258158
         },
         {
-          "rank": 63,
+          "rank": 64,
           "guild": "Dragons Lair",
           "value": 250821
         },
         {
-          "rank": 64,
+          "rank": 65,
           "guild": "Sawle",
           "value": 246492
         },
         {
-          "rank": 65,
+          "rank": 66,
           "guild": "Yaaas Queen",
           "value": 245171
         },
         {
-          "rank": 66,
+          "rank": 67,
           "guild": "ANTHOS",
           "value": 240854
         },
         {
-          "rank": 67,
+          "rank": 68,
           "guild": "Crystal",
           "value": 233691
         },
         {
-          "rank": 68,
+          "rank": 69,
           "guild": "Dragon Weyr",
           "value": 229326
         },
         {
-          "rank": 69,
+          "rank": 70,
           "guild": "OldHats",
           "value": 168902
         },
         {
-          "rank": 70,
+          "rank": 71,
           "guild": "DragonsLayer",
           "value": 167630
         },
         {
-          "rank": 71,
+          "rank": 72,
           "guild": "trinity",
           "value": 163593
         },
         {
-          "rank": 72,
+          "rank": 73,
           "guild": "CubbyNeko",
           "value": 162900
         },
         {
-          "rank": 73,
+          "rank": 74,
           "guild": "Camp Bushido",
           "value": 158812
         },
         {
-          "rank": 74,
+          "rank": 75,
           "guild": "SquirtyGuns",
           "value": 156944
         },
         {
-          "rank": 75,
+          "rank": 76,
           "guild": "Secret Magic",
           "value": 154187
-        },
-        {
-          "rank": 76,
-          "guild": "Lilithlandya",
-          "value": 153280
         },
         {
           "rank": 77,
@@ -1502,57 +1512,57 @@
         {
           "rank": 1,
           "guild": "Welton Glade",
-          "value": 7968
+          "value": 7977
         },
         {
           "rank": 2,
           "guild": "Breadfish",
-          "value": 6703
+          "value": 7173
         },
         {
           "rank": 3,
           "guild": "HIGHGARDEN",
-          "value": 3189
+          "value": 3200
         },
         {
           "rank": 4,
           "guild": "H\u026a\u0262\u029cF\u1d0f\u0280\u1d07s\u1d1b",
-          "value": 1518
+          "value": 1514
         },
         {
           "rank": 5,
           "guild": "Capital",
-          "value": 1514
+          "value": 1502
         },
         {
           "rank": 6,
           "guild": "Smokethorn",
-          "value": 608
+          "value": 600
         },
         {
           "rank": 7,
           "guild": "Midnight Sky",
-          "value": 594
+          "value": 597
         },
         {
           "rank": 8,
           "guild": "Crow Police",
-          "value": 441
+          "value": 436
         },
         {
           "rank": 9,
           "guild": "Strawbunnies",
-          "value": 421
+          "value": 419
         },
         {
           "rank": 10,
           "guild": "et\u00ebrnal",
-          "value": 368
+          "value": 367
         },
         {
           "rank": 11,
           "guild": "RuinedWaffle",
-          "value": 267
+          "value": 278
         },
         {
           "rank": 12,
@@ -1562,7 +1572,7 @@
         {
           "rank": 13,
           "guild": "XoXo",
-          "value": 165
+          "value": 163
         },
         {
           "rank": 14,
@@ -1577,12 +1587,12 @@
         {
           "rank": 16,
           "guild": "GenAtomics",
-          "value": 127
+          "value": 126
         },
         {
           "rank": 17,
           "guild": "Rivulet",
-          "value": 116
+          "value": 114
         },
         {
           "rank": 18,
@@ -1602,17 +1612,17 @@
         {
           "rank": 21,
           "guild": "Nova Nexa",
-          "value": 74
+          "value": 73
         },
         {
           "rank": 22,
           "guild": "Ad Meliora",
-          "value": 73
+          "value": 71
         },
         {
           "rank": 23,
           "guild": "EL Kingdom",
-          "value": 71
+          "value": 70
         },
         {
           "rank": 24,
@@ -1622,12 +1632,12 @@
         {
           "rank": 25,
           "guild": "MomoFanciers",
-          "value": 56
+          "value": 55
         },
         {
           "rank": 26,
           "guild": "blossoms",
-          "value": 51
+          "value": 50
         },
         {
           "rank": 27,
@@ -1637,12 +1647,12 @@
         {
           "rank": 28,
           "guild": "Andorinhas",
-          "value": 42
+          "value": 41
         },
         {
           "rank": 29,
-          "guild": "Angel Stars",
-          "value": 37
+          "guild": "Ashryver",
+          "value": 39
         },
         {
           "rank": 30,
@@ -1651,48 +1661,48 @@
         },
         {
           "rank": 31,
-          "guild": "Yondu",
+          "guild": "Angel Stars",
           "value": 36
         },
         {
           "rank": 32,
-          "guild": "Mosaic",
-          "value": 35
+          "guild": "Yondu",
+          "value": 36
         },
         {
           "rank": 33,
-          "guild": "Serenity",
-          "value": 33
+          "guild": "Mosaic",
+          "value": 34
         },
         {
           "rank": 34,
+          "guild": "Serenity",
+          "value": 32
+        },
+        {
+          "rank": 35,
           "guild": "astrokiwi",
           "value": 30
         },
         {
-          "rank": 35,
+          "rank": 36,
+          "guild": "Exodia",
+          "value": 29
+        },
+        {
+          "rank": 37,
           "guild": "RubyNoir",
           "value": 28
         },
         {
-          "rank": 36,
+          "rank": 38,
           "guild": "Ethereal",
           "value": 26
         },
         {
-          "rank": 37,
+          "rank": 39,
           "guild": "Lumina",
           "value": 26
-        },
-        {
-          "rank": 38,
-          "guild": "Ashryver",
-          "value": 25
-        },
-        {
-          "rank": 39,
-          "guild": "Exodia",
-          "value": 25
         },
         {
           "rank": 40,
@@ -1701,7 +1711,7 @@
         },
         {
           "rank": 41,
-          "guild": "\u591a\u4e91\u5c0f\u96e8",
+          "guild": "Vixens",
           "value": 23
         },
         {
@@ -1721,122 +1731,122 @@
         },
         {
           "rank": 45,
+          "guild": "\u591a\u4e91\u5c0f\u96e8",
+          "value": 22
+        },
+        {
+          "rank": 46,
           "guild": "Wildflower",
           "value": 21
         },
         {
-          "rank": 46,
+          "rank": 47,
           "guild": "Dragon Weyr",
           "value": 20
         },
         {
-          "rank": 47,
+          "rank": 48,
           "guild": "Dreamy Angel",
           "value": 20
         },
         {
-          "rank": 48,
+          "rank": 49,
           "guild": "meal",
           "value": 20
         },
         {
-          "rank": 49,
+          "rank": 50,
           "guild": "Area51",
           "value": 19
         },
         {
-          "rank": 50,
+          "rank": 51,
           "guild": "BlackHawk",
           "value": 19
         },
         {
-          "rank": 51,
+          "rank": 52,
           "guild": "Seamrialhy",
           "value": 19
         },
         {
-          "rank": 52,
+          "rank": 53,
           "guild": "Dragons Lair",
           "value": 18
         },
         {
-          "rank": 53,
+          "rank": 54,
           "guild": "Elysea",
           "value": 18
         },
         {
-          "rank": 54,
+          "rank": 55,
           "guild": "LOVELYNIKKI",
           "value": 16
         },
         {
-          "rank": 55,
+          "rank": 56,
           "guild": "ZEPHYR",
           "value": 16
         },
         {
-          "rank": 56,
+          "rank": 57,
           "guild": "PapoteMalot2",
           "value": 15
         },
         {
-          "rank": 57,
+          "rank": 58,
           "guild": "Sawle",
           "value": 15
         },
         {
-          "rank": 58,
+          "rank": 59,
           "guild": "\u03b1q\u03c5\u03b5\u2113\u03b1rr\u03b5",
           "value": 14
         },
         {
-          "rank": 59,
+          "rank": 60,
           "guild": "\u5f20\u5bb6\u754c",
           "value": 14
         },
         {
-          "rank": 60,
+          "rank": 61,
           "guild": "Anelisse",
           "value": 13
         },
         {
-          "rank": 61,
+          "rank": 62,
           "guild": "Crystal",
           "value": 13
         },
         {
-          "rank": 62,
+          "rank": 63,
           "guild": "FELINE FEVER",
           "value": 13
         },
         {
-          "rank": 63,
+          "rank": 64,
           "guild": "Royal Beauty",
           "value": 13
         },
         {
-          "rank": 64,
+          "rank": 65,
           "guild": "DEVOID",
           "value": 12
         },
         {
-          "rank": 65,
+          "rank": 66,
           "guild": "MomosMisfits",
           "value": 12
         },
         {
-          "rank": 66,
+          "rank": 67,
           "guild": "Waterfall",
           "value": 12
         },
         {
-          "rank": 67,
-          "guild": "Camp Bushido",
-          "value": 10
-        },
-        {
           "rank": 68,
-          "guild": "Lilithlandya",
+          "guild": "Camp Bushido",
           "value": 10
         },
         {
@@ -1986,22 +1996,22 @@
         },
         {
           "rank": 98,
-          "guild": "SquirtyGuns",
-          "value": 3
-        },
-        {
-          "rank": 99,
           "guild": "Crunchy Taco",
           "value": 2
         },
         {
-          "rank": 100,
+          "rank": 99,
           "guild": "Crystalli",
           "value": 2
         },
         {
-          "rank": 101,
+          "rank": 100,
           "guild": "Gemmy",
+          "value": 2
+        },
+        {
+          "rank": 101,
+          "guild": "SquirtyGuns",
           "value": 2
         },
         {
