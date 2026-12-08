@@ -10,6 +10,7 @@ import { AboutView } from "./components/AboutView";
 import { DataVizView } from "./components/DataVizView";
 import { LeaderboardsView } from "./components/LeaderboardsView";
 import { StageRankingsView } from "./components/StageRankingsView";
+import { ToolsView } from "./components/ToolsView";
 import type { LeaderboardsData, MetaData, StageNavTarget, StagesData } from "./types";
 import {
   buildAppUrlSearch,
@@ -131,6 +132,14 @@ function App() {
         </NavTab>
         <NavTab
           className="tab"
+          active={tab === "tools"}
+          href={tabLink({ tab: "tools" })}
+          onNavigate={() => navigateUrl({ tab: "tools" })}
+        >
+          Tools
+        </NavTab>
+        <NavTab
+          className="tab"
           active={tab === "about"}
           href={tabLink({ tab: "about" })}
           onNavigate={() => navigateUrl({ tab: "about" })}
@@ -160,7 +169,7 @@ function App() {
         </nav>
       )}
 
-      {tab !== "about" && tab !== "dataviz" && (
+      {(tab === "story" || tab === "commission") && (
         <nav className="subtabs">
           <NavTab
             className="subtab"
@@ -183,6 +192,10 @@ function App() {
 
       <div hidden={tab !== "about"}>
         <AboutView />
+      </div>
+
+      <div hidden={tab !== "tools"}>
+        <ToolsView />
       </div>
 
       <div hidden={tab !== "dataviz"}>

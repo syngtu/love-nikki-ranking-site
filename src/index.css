@@ -526,6 +526,102 @@ button {
   color: var(--accent);
 }
 
+.about-section-body code {
+  padding: 0.1rem 0.35rem;
+  border-radius: 6px;
+  background: var(--accent-light);
+  font-size: 0.85em;
+}
+
+/* Tools */
+.tool-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  max-width: 360px;
+  margin-top: 1.25rem;
+}
+
+.tool-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.tool-field input {
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  color: var(--text);
+  font-size: 0.875rem;
+  font-family: inherit;
+}
+
+.tool-field input:focus {
+  outline: 2px solid var(--accent-light);
+  border-color: var(--accent);
+}
+
+.tool-password-wrap {
+  display: flex;
+}
+
+.tool-password-wrap input {
+  flex: 1;
+  min-width: 0;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.tool-password-toggle {
+  padding: 0 0.85rem;
+  border: 1px solid var(--border);
+  border-left: none;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.tool-password-toggle:hover {
+  background: var(--bg-card-hover);
+  color: var(--accent-dark);
+}
+
+.tool-submit {
+  align-self: flex-start;
+  padding: 0.55rem 1.1rem;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.tool-submit:hover:not(:disabled) {
+  background: var(--accent-dark);
+}
+
+.tool-submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.tool-status {
+  font-size: 0.875rem;
+}
+
+.tool-status--success {
+  color: #2e7d4f;
+}
+
+.tool-status--error {
+  color: #c0392b;
+}
+
 /* Data Viz */
 .data-viz-controls {
   display: flex;

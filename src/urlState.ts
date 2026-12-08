@@ -28,7 +28,7 @@ export const DEFAULT_APP_URL_STATE: AppUrlState = {
   commissionStage: null,
 };
 
-const MODES: Mode[] = ["story", "commission", "dataviz", "about"];
+const MODES: Mode[] = ["story", "commission", "dataviz", "tools", "about"];
 const VIEWS: View[] = ["leaderboards", "stages"];
 const VIZ_TABS: DataVizTab[] = ["individual", "guild"];
 const STAGE_TYPES = ["main", "side"] as const;
