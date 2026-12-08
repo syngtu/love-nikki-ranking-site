@@ -10,6 +10,7 @@ type RequestStatus =
 function GetClothesDateForm() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [isPasswordVisible, setIsPasswordVisible] = useState(false);
   const [status, setStatus] = useState<RequestStatus>({ kind: "idle" });
 
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
@@ -47,14 +48,25 @@ function GetClothesDateForm() {
       </label>
       <label className="tool-field">
         Password
-        <input
-          type="password"
-          value={password}
-          onChange={(event) => setPassword(event.target.value)}
-          autoComplete="off"
-          required
-          disabled={isLoading}
-        />
+        <span className="tool-password-wrap">
+          <input
+            type={isPasswordVisible ? "text" : "password"}
+            value={password}
+            onChange={(event) => setPassword(event.target.value)}
+            autoComplete="off"
+            required
+            disabled={isLoading}
+          />
+          <button
+            type="button"
+            className="tool-password-toggle"
+            onClick={() => setIsPasswordVisible((visible) => !visible)}
+            aria-pressed={isPasswordVisible}
+            aria-label={isPasswordVisible ? "Hide password" : "Show password"}
+          >
+            {isPasswordVisible ? "Hide" : "Show"}
+          </button>
+        </span>
       </label>
       <button type="submit" className="tool-submit" disabled={isLoading}>
         {isLoading ? "Getting your file…" : "Get clothes_date"}
