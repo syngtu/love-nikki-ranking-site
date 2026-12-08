@@ -38,16 +38,24 @@ export async function requestClothesDate(
   if (response.ok) {
     return { ok: true, file: body as ClothesDateFile };
   }
-  if (response.status === 429 && typeof body.retry_after_seconds === "number") {
-    return {
-      ok: false,
-      message: `You've reached the limit of 5 requests in 20 minutes. Try again in ${minutesUntil(body.retry_after_seconds)}.`,
-    };
+  return { ok: false, message: errorMessageForStatus(response.status, body.retry_after_seconds) };
+}
+
+function errorMessageForStatus(status: number, retryAfterSeconds: unknown): string {
+  switch (status) {
+    case 400:
+      return "Enter a valid email address and password.";
+    case 401:
+      return "Login failed. Check your email and password, and that email/password login is enabled on your account.";
+    case 429:
+      return typeof retryAfterSeconds === "number"
+        ? `You've reached the limit of 5 requests in 20 minutes. Try again in ${minutesUntil(retryAfterSeconds)}.`
+        : "You've reached the limit of 5 requests in 20 minutes. Try again later.";
+    case 502:
+      return "Couldn't reach the Love Nikki servers. Please try again later.";
+    default:
+      return "Something went wrong. Please try again later.";
   }
-  return {
-    ok: false,
-    message: typeof body.error === "string" ? body.error : "Something went wrong. Please try again later.",
-  };
 }
 
 export function downloadTextFile(filename: string, content: string) {
