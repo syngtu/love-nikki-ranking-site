@@ -1,4 +1,4 @@
-export const CLOTHES_DATE_API_URL = "";
+export const CLOTHES_DATE_API_URL = "https://fl2dipdp7vlgrngecb27xlm76m0ensjt.lambda-url.ap-southeast-2.on.aws/";
 
 export type ClothesDateFile = {
   filename: string;
