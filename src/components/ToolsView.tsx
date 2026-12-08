@@ -77,9 +77,9 @@ export function ToolsView() {
           <div className="about-section-body">
             <p>
               This tool gets your <code>clothes_date</code> file without you
-              having to use an emulator or root the game yourself. Log in with
-              the email and password bound to your Love Nikki account, and the
-              file will download.
+              having to use an emulator or root the game yourself. First, make sure you've enabled email/password login on your account, then enter
+              the email and password below. The
+              file will then download.
             </p>
             <p>
               <code>clothes_date</code> is a file that you can upload to
@@ -89,14 +89,16 @@ export function ToolsView() {
             </p>
             <ul>
               <li>
-                <strong>Your email and password are never logged or stored.</strong>{" "}
-                They are only used to log in to the game for this one request.
-                To enforce the request limit, a one-way hash of your IP
+                You can make up to <strong>5 requests every 20 minutes</strong>.
+                Failed logins count towards this limit.
+              </li>
+              <li>
+                To enforce the request limit, your IP
                 address is kept for 20 minutes, then deleted.
               </li>
               <li>
-                You can make up to <strong>5 requests every 20 minutes</strong>.
-                Failed logins count towards this limit.
+                <strong>Your email and password are never logged or stored.</strong>{" "}
+                They are only used to log in to the game for this one request.
               </li>
               <li>
                 This tool is fan-made and not affiliated with the game. It is
