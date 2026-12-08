@@ -50,7 +50,7 @@ export interface MetaData {
   last_updated: string;
 }
 
-export type Mode = "story" | "commission" | "dataviz" | "about";
+export type Mode = "story" | "commission" | "dataviz" | "tools" | "about";
 export type View = "leaderboards" | "stages";
 export type DataVizTab = "individual" | "guild";
 

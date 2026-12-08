@@ -82,21 +82,15 @@ export function AboutView() {
                         </p>
 
                         <p>
-                            <a href="https://ln.nikkis.info/">Nikki's Info</a> -
-                            A guide you can use to get the best items for a
-                            stage.
-                        </p>
-                        <p>
-                            <a href="https://nikkicalc.com/">Nikki Calc</a> -
-                            Another guide you can use to get the best items for
-                            a stage.
+                            <a href="https://nikkicalc.com/">Nikki Calc</a> - A
+                            guide you can use to get the best items for a stage.
                         </p>
                         <p>
                             <a href="https://github.com/crescendont/ln-scoring-algorithm-updated">
                                 LN Scoring Algorithm
                             </a>{" "}
-                            - Yet another guide you can use to get the best
-                            items for a stage.
+                            - Another guide you can use to get the best items
+                            for a stage.
                         </p>
                     </div>
                 </section>
