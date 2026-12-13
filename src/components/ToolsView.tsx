@@ -282,8 +282,7 @@ export function ToolsView() {
               CSV per mode listing every stage.
             </p>
             <p>
-              It usually takes 10–30 seconds. The first request after the
-              tool has been idle for a while can take a little longer.
+              It usually takes 10–30 seconds.
             </p>
             <FindPotentialRanksForm />
           </div>
