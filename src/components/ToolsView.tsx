@@ -203,8 +203,13 @@ function FindPotentialRanksForm() {
           />
         </label>
         <button type="submit" className="tool-submit" disabled={isLoading}>
-          {isLoading ? "Calculating… (this can take up to a minute)" : "Find potential ranks"}
+          Find potential ranks
         </button>
+        {isLoading && (
+          <p className="tool-status" role="status">
+            Loading...
+          </p>
+        )}
         {status.kind === "error" && (
           <p className="tool-status tool-status--error" role="status">
             {status.message}
@@ -275,6 +280,10 @@ export function ToolsView() {
               account ID is filled in from the file name. You'll see how many
               leaderboard points and places you could gain, and can download a
               CSV per mode listing every stage.
+            </p>
+            <p>
+              It usually takes 10–30 seconds. The first request after the
+              tool has been idle for a while can take a little longer.
             </p>
             <FindPotentialRanksForm />
           </div>
