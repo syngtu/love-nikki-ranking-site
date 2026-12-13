@@ -103,7 +103,7 @@
         {
           "rank": 17,
           "name": "Nicky",
-          "value": 55,
+          "value": 56,
           "guild": "Midnight Sky"
         },
         {
@@ -151,7 +151,7 @@
         {
           "rank": 25,
           "name": "Master",
-          "value": 31,
+          "value": 30,
           "guild": "HIGHGARDEN"
         },
         {
@@ -246,15 +246,15 @@
         },
         {
           "rank": 41,
-          "name": "Lucy101",
+          "name": "Erin",
           "value": 9,
-          "guild": "Andorinhas"
+          "guild": "Dreamy Queen"
         },
         {
           "rank": 42,
-          "name": "Erin",
-          "value": 8,
-          "guild": "Dreamy Queen"
+          "name": "Lucy101",
+          "value": 9,
+          "guild": "Andorinhas"
         },
         {
           "rank": 43,
@@ -318,67 +318,67 @@
         },
         {
           "rank": 53,
-          "name": "Elli",
-          "value": 6,
-          "guild": ""
-        },
-        {
-          "rank": 54,
           "name": "Jupitia",
           "value": 6,
           "guild": "Nova Nexa"
         },
         {
-          "rank": 55,
+          "rank": 54,
           "name": "KayTee",
           "value": 6,
           "guild": ""
         },
         {
-          "rank": 56,
+          "rank": 55,
           "name": "Laila",
           "value": 6,
           "guild": "Ad Meliora"
         },
         {
-          "rank": 57,
+          "rank": 56,
           "name": "Maitreeya",
           "value": 6,
           "guild": "Dreamy Queen"
         },
         {
-          "rank": 58,
+          "rank": 57,
           "name": "MitUchiha",
           "value": 6,
           "guild": "PapoteMalot3"
         },
         {
-          "rank": 59,
+          "rank": 58,
           "name": "Selina",
           "value": 6,
           "guild": "Ad Meliora"
         },
         {
-          "rank": 60,
+          "rank": 59,
           "name": "nyx",
           "value": 6,
           "guild": "Breadfish"
         },
         {
-          "rank": 61,
+          "rank": 60,
           "name": "Alicia Marie",
           "value": 5,
           "guild": "Smokethorn"
         },
         {
-          "rank": 62,
+          "rank": 61,
           "name": "Aria",
           "value": 5,
           "guild": ""
         },
         {
-          "rank": 63,
+          "rank": 62,
           "name": "Eigencat",
+          "value": 5,
+          "guild": ""
+        },
+        {
+          "rank": 63,
+          "name": "Elli",
           "value": 5,
           "guild": ""
         },
@@ -390,99 +390,99 @@
         },
         {
           "rank": 65,
-          "name": "Mirielle",
-          "value": 5,
-          "guild": "Ashryver"
-        },
-        {
-          "rank": 66,
           "name": "Xareena",
           "value": 5,
           "guild": "Area51"
         },
         {
-          "rank": 67,
+          "rank": 66,
           "name": "yumi glitter",
           "value": 5,
           "guild": ""
         },
         {
-          "rank": 68,
+          "rank": 67,
           "name": "\u51cc\u7f8e\u96ea",
           "value": 5,
           "guild": "Angel Stars"
         },
         {
-          "rank": 69,
-          "name": "Brian Spades",
-          "value": 4,
-          "guild": ""
-        },
-        {
-          "rank": 70,
+          "rank": 68,
           "name": "Cherry Ann",
           "value": 4,
           "guild": "Welton Glade"
         },
         {
-          "rank": 71,
+          "rank": 69,
           "name": "Elli Miku",
           "value": 4,
           "guild": "blossoms"
         },
         {
-          "rank": 72,
+          "rank": 70,
           "name": "Lyra Talise",
           "value": 4,
           "guild": "Smokethorn"
         },
         {
-          "rank": 73,
+          "rank": 71,
           "name": "Maithy Le",
           "value": 4,
           "guild": "Smokethorn"
         },
         {
-          "rank": 74,
+          "rank": 72,
+          "name": "Mirielle",
+          "value": 4,
+          "guild": "Ashryver"
+        },
+        {
+          "rank": 73,
           "name": "PeachyFreak",
           "value": 4,
           "guild": "RuinedWaffle"
         },
         {
-          "rank": 75,
+          "rank": 74,
           "name": "Saccha Cere",
           "value": 4,
-          "guild": ""
+          "guild": "Breadfish"
         },
         {
-          "rank": 76,
+          "rank": 75,
           "name": "Sallie Rana",
           "value": 4,
           "guild": ""
         },
         {
-          "rank": 77,
+          "rank": 76,
           "name": "\u1d0diss\u1d07mmy\u0280oo",
           "value": 4,
           "guild": "astrokiwi"
         },
         {
-          "rank": 78,
+          "rank": 77,
           "name": "Aquarelle",
           "value": 3,
           "guild": "Stardust"
         },
         {
-          "rank": 79,
+          "rank": 78,
           "name": "Ariina",
           "value": 3,
           "guild": "Wildflower"
         },
         {
-          "rank": 80,
+          "rank": 79,
           "name": "Arsian",
           "value": 3,
           "guild": "Rivulet"
+        },
+        {
+          "rank": 80,
+          "name": "Brian Spades",
+          "value": 3,
+          "guild": ""
         },
         {
           "rank": 81,
@@ -566,7 +566,7 @@
           "rank": 94,
           "name": "nantoka33",
           "value": 3,
-          "guild": "SanrioBliss"
+          "guild": ""
         },
         {
           "rank": 95,
@@ -618,387 +618,387 @@
         },
         {
           "rank": 103,
+          "name": "Ding",
+          "value": 2,
+          "guild": "\u03b1q\u03c5\u03b5\u2113\u03b1rr\u03b5"
+        },
+        {
+          "rank": 104,
           "name": "Ella Joy",
           "value": 2,
           "guild": "Capital"
         },
         {
-          "rank": 104,
+          "rank": 105,
           "name": "Ellie Han",
           "value": 2,
           "guild": ""
         },
         {
-          "rank": 105,
+          "rank": 106,
           "name": "Evangeline",
           "value": 2,
           "guild": "Driftwood"
         },
         {
-          "rank": 106,
+          "rank": 107,
           "name": "Fuchsia",
           "value": 2,
           "guild": ""
         },
         {
-          "rank": 107,
+          "rank": 108,
           "name": "Helianthus",
           "value": 2,
           "guild": "STARburst"
         },
         {
-          "rank": 108,
+          "rank": 109,
           "name": "Journee",
           "value": 2,
           "guild": "Vorpals"
         },
         {
-          "rank": 109,
+          "rank": 110,
           "name": "Kate",
           "value": 2,
           "guild": "Yaaas Queen"
         },
         {
-          "rank": 110,
+          "rank": 111,
           "name": "Lawson Joan",
           "value": 2,
           "guild": "PapoteMalot2"
         },
         {
-          "rank": 111,
+          "rank": 112,
           "name": "Lee Gyeol",
           "value": 2,
           "guild": "Lumina"
         },
         {
-          "rank": 112,
+          "rank": 113,
           "name": "Leon",
           "value": 2,
           "guild": "Seamrialhy"
         },
         {
-          "rank": 113,
+          "rank": 114,
           "name": "Lethe",
           "value": 2,
           "guild": "Sawle"
         },
         {
-          "rank": 114,
+          "rank": 115,
           "name": "LiamTeen365",
           "value": 2,
           "guild": "Exodia"
         },
         {
-          "rank": 115,
+          "rank": 116,
           "name": "Lottie la",
           "value": 2,
           "guild": "PATD"
         },
         {
-          "rank": 116,
+          "rank": 117,
           "name": "Luna Sho",
           "value": 2,
           "guild": ""
         },
         {
-          "rank": 117,
+          "rank": 118,
           "name": "MYLA S",
           "value": 2,
           "guild": ""
         },
         {
-          "rank": 118,
+          "rank": 119,
           "name": "Micchi",
           "value": 2,
           "guild": "Midnight Sky"
         },
         {
-          "rank": 119,
+          "rank": 120,
           "name": "Milenia",
           "value": 2,
           "guild": "RuinedWaffle"
         },
         {
-          "rank": 120,
+          "rank": 121,
           "name": "MoldSpore",
           "value": 2,
           "guild": "GDragon"
         },
         {
-          "rank": 121,
+          "rank": 122,
           "name": "MorganaBlix",
           "value": 2,
           "guild": "\u03b1q\u03c5\u03b5\u2113\u03b1rr\u03b5"
         },
         {
-          "rank": 122,
+          "rank": 123,
           "name": "Negar",
           "value": 2,
           "guild": "Mosaic"
         },
         {
-          "rank": 123,
+          "rank": 124,
           "name": "Nimdock",
           "value": 2,
           "guild": "Interce"
         },
         {
-          "rank": 124,
+          "rank": 125,
           "name": "RadEmpoleon",
           "value": 2,
           "guild": "Midnight Sky"
         },
         {
-          "rank": 125,
+          "rank": 126,
           "name": "Rhies",
           "value": 2,
           "guild": "Faeryland"
         },
         {
-          "rank": 126,
+          "rank": 127,
           "name": "Ruby Lissa",
           "value": 2,
           "guild": "Capital"
         },
         {
-          "rank": 127,
+          "rank": 128,
           "name": "Sainan",
           "value": 2,
           "guild": "RubyNoir"
         },
         {
-          "rank": 128,
+          "rank": 129,
           "name": "Sakiya",
           "value": 2,
           "guild": "Rivulet"
         },
         {
-          "rank": 129,
+          "rank": 130,
           "name": "Shia",
           "value": 2,
           "guild": "Vixens"
         },
         {
-          "rank": 130,
+          "rank": 131,
           "name": "Shimanla",
           "value": 2,
           "guild": "Crystal"
         },
         {
-          "rank": 131,
+          "rank": 132,
           "name": "Stephanie",
           "value": 2,
           "guild": "Witch Hazel"
         },
         {
-          "rank": 132,
+          "rank": 133,
           "name": "Trillium Mal",
           "value": 2,
           "guild": "GDragon"
         },
         {
-          "rank": 133,
+          "rank": 134,
           "name": "Valentina",
           "value": 2,
           "guild": "Rivulet"
         },
         {
-          "rank": 134,
+          "rank": 135,
           "name": "Via Blue",
           "value": 2,
           "guild": "LOVELYNIKKI"
         },
         {
-          "rank": 135,
+          "rank": 136,
           "name": "YuzukiSanae",
           "value": 2,
           "guild": "GDragon"
         },
         {
-          "rank": 136,
+          "rank": 137,
           "name": "iAkiraX",
           "value": 2,
           "guild": "\u5f20\u5bb6\u754c"
         },
         {
-          "rank": 137,
+          "rank": 138,
           "name": "newtbaby84",
           "value": 2,
           "guild": ""
         },
         {
-          "rank": 138,
+          "rank": 139,
           "name": "okayhyeran",
           "value": 2,
           "guild": ""
         },
         {
-          "rank": 139,
+          "rank": 140,
           "name": "Abelladonus",
           "value": 1,
           "guild": "TeamRocket"
         },
         {
-          "rank": 140,
+          "rank": 141,
           "name": "Adrasteia",
           "value": 1,
           "guild": "et\u00ebrnal"
         },
         {
-          "rank": 141,
+          "rank": 142,
           "name": "Adrenya",
           "value": 1,
           "guild": "BlackHawk"
         },
         {
-          "rank": 142,
+          "rank": 143,
           "name": "AgusWindy",
           "value": 1,
           "guild": "Crystalli"
         },
         {
-          "rank": 143,
+          "rank": 144,
           "name": "Ai Chizue",
           "value": 1,
           "guild": "Dreamy Angel"
         },
         {
-          "rank": 144,
+          "rank": 145,
           "name": "Ali Leach",
           "value": 1,
           "guild": "Exodia"
         },
         {
-          "rank": 145,
+          "rank": 146,
           "name": "Alice",
           "value": 1,
           "guild": "OrionNebula"
         },
         {
-          "rank": 146,
+          "rank": 147,
           "name": "Alya",
           "value": 1,
           "guild": "Smokethorn"
         },
         {
-          "rank": 147,
+          "rank": 148,
           "name": "An An",
           "value": 1,
           "guild": "Exodia"
         },
         {
-          "rank": 148,
+          "rank": 149,
           "name": "AquaGirl",
           "value": 1,
           "guild": "SquirtyGuns"
         },
         {
-          "rank": 149,
+          "rank": 150,
           "name": "Argent Storm",
           "value": 1,
           "guild": "Anelisse"
         },
         {
-          "rank": 150,
+          "rank": 151,
           "name": "Ascelin",
           "value": 1,
           "guild": "Nova Nexa"
         },
         {
-          "rank": 151,
+          "rank": 152,
           "name": "Bilky WospaV",
           "value": 1,
           "guild": ""
         },
         {
-          "rank": 152,
+          "rank": 153,
           "name": "B\u00e9Ti\u1ebfn",
           "value": 1,
           "guild": "OldHats"
         },
         {
-          "rank": 153,
+          "rank": 154,
           "name": "Camille",
           "value": 1,
           "guild": "Crunchy Taco"
         },
         {
-          "rank": 154,
+          "rank": 155,
           "name": "Celeste",
           "value": 1,
           "guild": "meal"
         },
         {
-          "rank": 155,
+          "rank": 156,
           "name": "Centauri",
           "value": 1,
           "guild": "\u5f20\u5bb6\u754c"
         },
         {
-          "rank": 156,
+          "rank": 157,
           "name": "Charlotte",
           "value": 1,
           "guild": "Skyloft"
         },
         {
-          "rank": 157,
+          "rank": 158,
           "name": "Cherry",
           "value": 1,
           "guild": "MAJESTICS"
         },
         {
-          "rank": 158,
+          "rank": 159,
           "name": "Ciel",
           "value": 1,
           "guild": "RuinedWaffle"
         },
         {
-          "rank": 159,
+          "rank": 160,
           "name": "Corsica Mraw",
           "value": 1,
           "guild": "Shadowmere"
         },
         {
-          "rank": 160,
+          "rank": 161,
           "name": "Cyllessil",
           "value": 1,
           "guild": "Area51"
         },
         {
-          "rank": 161,
+          "rank": 162,
           "name": "Cytega",
           "value": 1,
           "guild": "Smokethorn"
         },
         {
-          "rank": 162,
+          "rank": 163,
           "name": "Deathaura",
           "value": 1,
           "guild": "Angel Stars"
         },
         {
-          "rank": 163,
+          "rank": 164,
           "name": "Deerina",
           "value": 1,
           "guild": ""
         },
         {
-          "rank": 164,
+          "rank": 165,
           "name": "Denice",
           "value": 1,
           "guild": ""
         },
         {
-          "rank": 165,
+          "rank": 166,
           "name": "Diana Garcia",
           "value": 1,
           "guild": "DragonsLayer"
-        },
-        {
-          "rank": 166,
-          "name": "Ding",
-          "value": 1,
-          "guild": "\u03b1q\u03c5\u03b5\u2113\u03b1rr\u03b5"
         },
         {
           "rank": 167,
@@ -1416,150 +1416,156 @@
         },
         {
           "rank": 236,
+          "name": "Unknown101",
+          "value": 1,
+          "guild": "GDragon"
+        },
+        {
+          "rank": 237,
           "name": "Victory",
           "value": 1,
           "guild": "\u591a\u4e91\u5c0f\u96e8"
         },
         {
-          "rank": 237,
+          "rank": 238,
           "name": "Viv",
           "value": 1,
           "guild": "Smokethorn"
         },
         {
-          "rank": 238,
+          "rank": 239,
           "name": "Vritto",
           "value": 1,
           "guild": ""
         },
         {
-          "rank": 239,
+          "rank": 240,
           "name": "Waverlyn",
           "value": 1,
           "guild": "Red Dynasty"
         },
         {
-          "rank": 240,
+          "rank": 241,
           "name": "Wishlane",
           "value": 1,
           "guild": "Welton Glade"
         },
         {
-          "rank": 241,
+          "rank": 242,
           "name": "Xin Qi Lian",
           "value": 1,
           "guild": "Exodia"
         },
         {
-          "rank": 242,
+          "rank": 243,
           "name": "Yeska",
           "value": 1,
           "guild": ""
         },
         {
-          "rank": 243,
+          "rank": 244,
           "name": "Yoshi",
           "value": 1,
           "guild": "The Circle"
         },
         {
-          "rank": 244,
+          "rank": 245,
           "name": "Zanmon",
           "value": 1,
           "guild": ""
         },
         {
-          "rank": 245,
+          "rank": 246,
           "name": "Zavelv",
           "value": 1,
           "guild": ""
         },
         {
-          "rank": 246,
+          "rank": 247,
           "name": "Zetta",
           "value": 1,
           "guild": "Star Seers"
         },
         {
-          "rank": 247,
+          "rank": 248,
           "name": "abcfuxq",
           "value": 1,
           "guild": "HAL"
         },
         {
-          "rank": 248,
+          "rank": 249,
           "name": "auzumel",
           "value": 1,
           "guild": "Seamrialhy"
         },
         {
-          "rank": 249,
+          "rank": 250,
           "name": "chubby bunni",
           "value": 1,
           "guild": ""
         },
         {
-          "rank": 250,
+          "rank": 251,
           "name": "euterpryon",
           "value": 1,
           "guild": "Welton Glade"
         },
         {
-          "rank": 251,
+          "rank": 252,
           "name": "froggyfrog",
           "value": 1,
           "guild": "meal"
         },
         {
-          "rank": 252,
+          "rank": 253,
           "name": "mizukichan",
           "value": 1,
           "guild": "Dreamy Queen"
         },
         {
-          "rank": 253,
+          "rank": 254,
           "name": "orke",
           "value": 1,
           "guild": "Gemmy"
         },
         {
-          "rank": 254,
+          "rank": 255,
           "name": "potato WIBU",
           "value": 1,
           "guild": "Dreamy Angel"
         },
         {
-          "rank": 255,
+          "rank": 256,
           "name": "prune",
           "value": 1,
           "guild": "ARTEMIS"
         },
         {
-          "rank": 256,
+          "rank": 257,
           "name": "sara",
           "value": 1,
           "guild": "Camp Bushido"
         },
         {
-          "rank": 257,
+          "rank": 258,
           "name": "vatyra",
           "value": 1,
           "guild": "RuinedWaffle"
         },
         {
-          "rank": 258,
+          "rank": 259,
           "name": "xShade",
           "value": 1,
           "guild": "MomosMisfits"
         },
         {
-          "rank": 259,
+          "rank": 260,
           "name": "xyz",
           "value": 1,
           "guild": ""
         },
         {
-          "rank": 260,
+          "rank": 261,
           "name": "\u15ea\u5c3a\u4e28\u5343\u3112\u4e47\u5c3a",
           "value": 1,
           "guild": "Driftwood"
@@ -1614,13 +1620,13 @@
         {
           "rank": 8,
           "name": "Mikachuu",
-          "value": 76,
+          "value": 77,
           "guild": "Welton Glade"
         },
         {
           "rank": 9,
           "name": "AnxiousFarts",
-          "value": 71,
+          "value": 70,
           "guild": "Breadfish"
         },
         {
@@ -1632,13 +1638,13 @@
         {
           "rank": 11,
           "name": "Nicky",
-          "value": 28,
+          "value": 29,
           "guild": "Midnight Sky"
         },
         {
           "rank": 12,
           "name": "Enznya",
-          "value": 22,
+          "value": 21,
           "guild": "Welton Glade"
         },
         {
@@ -1849,7 +1855,7 @@
           "rank": 47,
           "name": "nantoka33",
           "value": 2,
-          "guild": "SanrioBliss"
+          "guild": ""
         },
         {
           "rank": 48,
@@ -2177,7 +2183,7 @@
         {
           "rank": 4,
           "name": "BEANLOVER420",
-          "value": 92,
+          "value": 91,
           "guild": "Breadfish"
         },
         {
@@ -2201,7 +2207,7 @@
         {
           "rank": 8,
           "name": "Mikachuu",
-          "value": 30,
+          "value": 31,
           "guild": "Welton Glade"
         },
         {
@@ -2388,7 +2394,7 @@
           "rank": 39,
           "name": "nantoka33",
           "value": 1,
-          "guild": "SanrioBliss"
+          "guild": ""
         },
         {
           "rank": 40,
@@ -2487,13 +2493,13 @@
         {
           "rank": 1,
           "name": "Leonie Quin",
-          "value": 19807343,
+          "value": 19808510,
           "guild": "Welton Glade"
         },
         {
           "rank": 2,
           "name": "ViolettaDoll",
-          "value": 19798071,
+          "value": 19799704,
           "guild": "HIGHGARDEN"
         },
         {
@@ -2529,7 +2535,7 @@
         {
           "rank": 8,
           "name": "Mikachuu",
-          "value": 15723545,
+          "value": 15727820,
           "guild": "Welton Glade"
         },
         {
@@ -2583,7 +2589,7 @@
         {
           "rank": 17,
           "name": "Nicky",
-          "value": 7456542,
+          "value": 7589593,
           "guild": "Midnight Sky"
         },
         {
@@ -2631,7 +2637,7 @@
         {
           "rank": 25,
           "name": "Master",
-          "value": 4005655,
+          "value": 3872683,
           "guild": "HIGHGARDEN"
         },
         {
@@ -2738,27 +2744,27 @@
         },
         {
           "rank": 43,
+          "name": "Erin",
+          "value": 1177543,
+          "guild": "Dreamy Queen"
+        },
+        {
+          "rank": 44,
           "name": "Indigo",
           "value": 1139520,
           "guild": "Bunny Beans"
         },
         {
-          "rank": 44,
+          "rank": 45,
           "name": "Mr Lance\u2113ot",
           "value": 1067082,
           "guild": "Welton Glade"
         },
         {
-          "rank": 45,
+          "rank": 46,
           "name": "Wilza",
           "value": 1059503,
           "guild": "EL Kingdom"
-        },
-        {
-          "rank": 46,
-          "name": "Erin",
-          "value": 1043034,
-          "guild": "Dreamy Queen"
         },
         {
           "rank": 47,
@@ -2828,69 +2834,69 @@
         },
         {
           "rank": 58,
-          "name": "Mirielle",
-          "value": 791776,
-          "guild": "Ashryver"
-        },
-        {
-          "rank": 59,
-          "name": "Elli",
-          "value": 780719,
-          "guild": ""
-        },
-        {
-          "rank": 60,
           "name": "nyx",
           "value": 778986,
           "guild": "Breadfish"
         },
         {
-          "rank": 61,
+          "rank": 59,
           "name": "MitUchiha",
           "value": 778298,
           "guild": "PapoteMalot3"
         },
         {
-          "rank": 62,
+          "rank": 60,
           "name": "KayTee",
           "value": 754705,
           "guild": ""
         },
         {
-          "rank": 63,
+          "rank": 61,
           "name": "yumi glitter",
           "value": 718594,
           "guild": ""
         },
         {
-          "rank": 64,
+          "rank": 62,
           "name": "Aria",
           "value": 699037,
           "guild": ""
         },
         {
-          "rank": 65,
+          "rank": 63,
           "name": "MINA",
           "value": 691865,
           "guild": "Serenity"
         },
         {
-          "rank": 66,
+          "rank": 64,
           "name": "Xareena",
           "value": 671512,
           "guild": "Area51"
         },
         {
-          "rank": 67,
+          "rank": 65,
           "name": "Alicia Marie",
           "value": 653216,
           "guild": "Smokethorn"
         },
         {
-          "rank": 68,
+          "rank": 66,
+          "name": "Elli",
+          "value": 648382,
+          "guild": ""
+        },
+        {
+          "rank": 67,
           "name": "Eigencat",
           "value": 635388,
           "guild": ""
+        },
+        {
+          "rank": 68,
+          "name": "Mirielle",
+          "value": 630106,
+          "guild": "Ashryver"
         },
         {
           "rank": 69,
@@ -2902,7 +2908,7 @@
           "rank": 70,
           "name": "Saccha Cere",
           "value": 564852,
-          "guild": ""
+          "guild": "Breadfish"
         },
         {
           "rank": 71,
@@ -2930,116 +2936,116 @@
         },
         {
           "rank": 75,
-          "name": "Brian Spades",
-          "value": 498460,
-          "guild": ""
-        },
-        {
-          "rank": 76,
           "name": "Elli Miku",
           "value": 493418,
           "guild": "blossoms"
         },
         {
-          "rank": 77,
+          "rank": 76,
           "name": "Yunyu",
           "value": 488628,
           "guild": ""
         },
         {
-          "rank": 78,
+          "rank": 77,
           "name": "Sallie Rana",
           "value": 485535,
           "guild": ""
         },
         {
-          "rank": 79,
+          "rank": 78,
           "name": "Ariina",
           "value": 475340,
           "guild": "Wildflower"
         },
         {
-          "rank": 80,
+          "rank": 79,
           "name": "Arsian",
           "value": 453444,
           "guild": "Rivulet"
         },
         {
-          "rank": 81,
+          "rank": 80,
           "name": "Popek",
           "value": 438332,
           "guild": "Nova Nexa"
         },
         {
-          "rank": 82,
+          "rank": 81,
           "name": "Dastriyln",
           "value": 431565,
           "guild": "Dreamy Queen"
         },
         {
-          "rank": 83,
+          "rank": 82,
           "name": "Aquarelle",
           "value": 426474,
           "guild": "Stardust"
         },
         {
-          "rank": 84,
+          "rank": 83,
           "name": "Lori",
           "value": 423261,
           "guild": "Capital"
         },
         {
-          "rank": 85,
+          "rank": 84,
           "name": "Tracy Khloe",
           "value": 423021,
           "guild": "Ethereal"
         },
         {
-          "rank": 86,
+          "rank": 85,
           "name": "semireese",
           "value": 421702,
           "guild": "Firesiders"
         },
         {
-          "rank": 87,
+          "rank": 86,
           "name": "nantoka33",
           "value": 415547,
-          "guild": "SanrioBliss"
+          "guild": ""
         },
         {
-          "rank": 88,
+          "rank": 87,
           "name": "Fuzzymoon",
           "value": 409351,
           "guild": "Straw Hat"
         },
         {
-          "rank": 89,
+          "rank": 88,
           "name": "Tegan",
           "value": 408594,
           "guild": ""
         },
         {
-          "rank": 90,
+          "rank": 89,
           "name": "Nick maxwel",
           "value": 405979,
           "guild": "MiraRoseZ"
         },
         {
-          "rank": 91,
+          "rank": 90,
           "name": "Nai",
           "value": 397992,
           "guild": ""
         },
         {
-          "rank": 92,
+          "rank": 91,
           "name": "Kennyyyyy",
           "value": 383328,
           "guild": "ZEPHYR"
         },
         {
-          "rank": 93,
+          "rank": 92,
           "name": "Randomized",
           "value": 381694,
+          "guild": ""
+        },
+        {
+          "rank": 93,
+          "name": "Brian Spades",
+          "value": 379579,
           "guild": ""
         },
         {
@@ -3056,375 +3062,375 @@
         },
         {
           "rank": 96,
+          "name": "Ding",
+          "value": 321192,
+          "guild": "\u03b1q\u03c5\u03b5\u2113\u03b1rr\u03b5"
+        },
+        {
+          "rank": 97,
           "name": "Lee Gyeol",
           "value": 314245,
           "guild": "Lumina"
         },
         {
-          "rank": 97,
+          "rank": 98,
           "name": "Ellie Han",
           "value": 308910,
           "guild": ""
         },
         {
-          "rank": 98,
+          "rank": 99,
           "name": "Rhies",
           "value": 307404,
           "guild": "Faeryland"
         },
         {
-          "rank": 99,
+          "rank": 100,
           "name": "Lawson Joan",
           "value": 295766,
           "guild": "PapoteMalot2"
         },
         {
-          "rank": 100,
+          "rank": 101,
           "name": "Negar",
           "value": 291951,
           "guild": "Mosaic"
         },
         {
-          "rank": 101,
+          "rank": 102,
           "name": "Anthea Twin",
           "value": 289696,
           "guild": "Elysea"
         },
         {
-          "rank": 102,
+          "rank": 103,
           "name": "Evangeline",
           "value": 289111,
           "guild": "Driftwood"
         },
         {
-          "rank": 103,
+          "rank": 104,
           "name": "Leon",
           "value": 288660,
           "guild": "Seamrialhy"
         },
         {
-          "rank": 104,
+          "rank": 105,
           "name": "Fuchsia",
           "value": 286770,
           "guild": ""
         },
         {
-          "rank": 105,
+          "rank": 106,
           "name": "Milenia",
           "value": 284653,
           "guild": "RuinedWaffle"
         },
         {
-          "rank": 106,
+          "rank": 107,
           "name": "Nimdock",
           "value": 283717,
           "guild": "Interce"
         },
         {
-          "rank": 107,
+          "rank": 108,
           "name": "Shia",
           "value": 281497,
           "guild": "Vixens"
         },
         {
-          "rank": 108,
+          "rank": 109,
           "name": "Bookstreet",
           "value": 277407,
           "guild": "FELINE FEVER"
         },
         {
-          "rank": 109,
+          "rank": 110,
           "name": "Valentina",
           "value": 274029,
           "guild": "Rivulet"
         },
         {
-          "rank": 110,
+          "rank": 111,
           "name": "Helianthus",
           "value": 271218,
           "guild": "STARburst"
         },
         {
-          "rank": 111,
+          "rank": 112,
           "name": "Stephanie",
           "value": 266635,
           "guild": "Witch Hazel"
         },
         {
-          "rank": 112,
+          "rank": 113,
           "name": "iAkiraX",
           "value": 265161,
           "guild": "\u5f20\u5bb6\u754c"
         },
         {
-          "rank": 113,
+          "rank": 114,
           "name": "Journee",
           "value": 265075,
           "guild": "Vorpals"
         },
         {
-          "rank": 114,
+          "rank": 115,
           "name": "Lottie la",
           "value": 264700,
           "guild": "PATD"
         },
         {
-          "rank": 115,
+          "rank": 116,
           "name": "Sakiya",
           "value": 263928,
           "guild": "Rivulet"
         },
         {
-          "rank": 116,
+          "rank": 117,
           "name": "RadEmpoleon",
           "value": 263362,
           "guild": "Midnight Sky"
         },
         {
-          "rank": 117,
+          "rank": 118,
           "name": "Artemesia",
           "value": 262815,
           "guild": "Stardust"
         },
         {
-          "rank": 118,
+          "rank": 119,
           "name": "okayhyeran",
           "value": 261146,
           "guild": ""
         },
         {
-          "rank": 119,
+          "rank": 120,
           "name": "Sainan",
           "value": 258785,
           "guild": "RubyNoir"
         },
         {
-          "rank": 120,
+          "rank": 121,
           "name": "Via Blue",
           "value": 258158,
           "guild": "LOVELYNIKKI"
         },
         {
-          "rank": 121,
+          "rank": 122,
           "name": "MorganaBlix",
           "value": 254354,
           "guild": "\u03b1q\u03c5\u03b5\u2113\u03b1rr\u03b5"
         },
         {
-          "rank": 122,
+          "rank": 123,
           "name": "Aprilia04",
           "value": 253693,
           "guild": "Dreamy Queen"
         },
         {
-          "rank": 123,
+          "rank": 124,
           "name": "Micchi",
           "value": 253642,
           "guild": "Midnight Sky"
         },
         {
-          "rank": 124,
+          "rank": 125,
           "name": "Trillium Mal",
           "value": 252688,
           "guild": "GDragon"
         },
         {
-          "rank": 125,
+          "rank": 126,
           "name": "Ruby Lissa",
           "value": 252594,
           "guild": "Capital"
         },
         {
-          "rank": 126,
+          "rank": 127,
           "name": "Days",
           "value": 252111,
           "guild": "blossoms"
         },
         {
-          "rank": 127,
+          "rank": 128,
           "name": "Bunty",
           "value": 251063,
           "guild": ""
         },
         {
-          "rank": 128,
+          "rank": 129,
           "name": "Aylee Medici",
           "value": 250821,
           "guild": "Dragons Lair"
         },
         {
-          "rank": 129,
+          "rank": 130,
           "name": "newtbaby84",
           "value": 249878,
           "guild": ""
         },
         {
-          "rank": 130,
+          "rank": 131,
           "name": "MoldSpore",
           "value": 249588,
           "guild": "GDragon"
         },
         {
-          "rank": 131,
+          "rank": 132,
           "name": "MYLA S",
           "value": 247353,
           "guild": ""
         },
         {
-          "rank": 132,
+          "rank": 133,
           "name": "Lethe",
           "value": 246492,
           "guild": "Sawle"
         },
         {
-          "rank": 133,
+          "rank": 134,
           "name": "Kate",
           "value": 245171,
           "guild": "Yaaas Queen"
         },
         {
-          "rank": 134,
+          "rank": 135,
           "name": "LiamTeen365",
           "value": 244255,
           "guild": "Exodia"
         },
         {
-          "rank": 135,
+          "rank": 136,
           "name": "Ella Joy",
           "value": 243419,
           "guild": "Capital"
         },
         {
-          "rank": 136,
+          "rank": 137,
           "name": "Luna Sho",
           "value": 239218,
           "guild": ""
         },
         {
-          "rank": 137,
+          "rank": 138,
           "name": "Shimanla",
           "value": 233691,
           "guild": "Crystal"
         },
         {
-          "rank": 138,
+          "rank": 139,
           "name": "YuzukiSanae",
           "value": 223555,
           "guild": "GDragon"
         },
         {
-          "rank": 139,
+          "rank": 140,
           "name": "HOTS",
           "value": 173042,
           "guild": "GDragon"
         },
         {
-          "rank": 140,
+          "rank": 141,
           "name": "Adrasteia",
           "value": 169421,
           "guild": "et\u00ebrnal"
         },
         {
-          "rank": 141,
+          "rank": 142,
           "name": "B\u00e9Ti\u1ebfn",
           "value": 168902,
           "guild": "OldHats"
         },
         {
-          "rank": 142,
+          "rank": 143,
           "name": "Diana Garcia",
           "value": 167630,
           "guild": "DragonsLayer"
         },
         {
-          "rank": 143,
+          "rank": 144,
           "name": "Ai Chizue",
           "value": 165370,
           "guild": "Dreamy Angel"
         },
         {
-          "rank": 144,
+          "rank": 145,
           "name": "Celeste",
           "value": 163646,
           "guild": "meal"
         },
         {
-          "rank": 145,
+          "rank": 146,
           "name": "Silverivy13",
           "value": 163593,
           "guild": "trinity"
         },
         {
-          "rank": 146,
+          "rank": 147,
           "name": "Kagura",
           "value": 163462,
           "guild": "Rivulet"
         },
         {
-          "rank": 147,
+          "rank": 148,
           "name": "Soreya",
           "value": 162900,
           "guild": "CubbyNeko"
         },
         {
-          "rank": 148,
+          "rank": 149,
           "name": "Mari",
           "value": 162304,
           "guild": "Vorpals"
         },
         {
-          "rank": 149,
+          "rank": 150,
           "name": "Adrenya",
           "value": 159908,
           "guild": "BlackHawk"
         },
         {
-          "rank": 150,
+          "rank": 151,
           "name": "sara",
           "value": 158812,
           "guild": "Camp Bushido"
         },
         {
-          "rank": 151,
+          "rank": 152,
           "name": "Mari",
           "value": 158562,
           "guild": "blossoms"
         },
         {
-          "rank": 152,
+          "rank": 153,
           "name": "Hank Agnes",
           "value": 158209,
           "guild": "Rivulet"
         },
         {
-          "rank": 153,
+          "rank": 154,
           "name": "AquaGirl",
           "value": 156944,
           "guild": "SquirtyGuns"
         },
         {
-          "rank": 154,
+          "rank": 155,
           "name": "Wishlane",
           "value": 156853,
           "guild": "Welton Glade"
         },
         {
-          "rank": 155,
+          "rank": 156,
           "name": "Helena",
           "value": 154187,
           "guild": "Secret Magic"
         },
         {
-          "rank": 156,
+          "rank": 157,
           "name": "An An",
           "value": 153280,
           "guild": "Exodia"
-        },
-        {
-          "rank": 157,
-          "name": "Ding",
-          "value": 150585,
-          "guild": "\u03b1q\u03c5\u03b5\u2113\u03b1rr\u03b5"
         },
         {
           "rank": 158,
@@ -3674,372 +3680,378 @@
         },
         {
           "rank": 199,
+          "name": "Unknown101",
+          "value": 132839,
+          "guild": "GDragon"
+        },
+        {
+          "rank": 200,
           "name": "vatyra",
           "value": 132757,
           "guild": "RuinedWaffle"
         },
         {
-          "rank": 200,
+          "rank": 201,
           "name": "Miki",
           "value": 132745,
           "guild": "DEVOID"
         },
         {
-          "rank": 201,
+          "rank": 202,
           "name": "xyz",
           "value": 132581,
           "guild": ""
         },
         {
-          "rank": 202,
+          "rank": 203,
           "name": "Denice",
           "value": 131810,
           "guild": ""
         },
         {
-          "rank": 203,
+          "rank": 204,
           "name": "Eurxdyne",
           "value": 131335,
           "guild": ""
         },
         {
-          "rank": 204,
+          "rank": 205,
           "name": "Minty",
           "value": 131240,
           "guild": "Stargazers\u671b\u661f"
         },
         {
-          "rank": 205,
+          "rank": 206,
           "name": "Nevaro",
           "value": 130313,
           "guild": ""
         },
         {
-          "rank": 206,
+          "rank": 207,
           "name": "Alice",
           "value": 130053,
           "guild": "OrionNebula"
         },
         {
-          "rank": 207,
+          "rank": 208,
           "name": "mizukichan",
           "value": 129784,
           "guild": "Dreamy Queen"
         },
         {
-          "rank": 208,
+          "rank": 209,
           "name": "Sapphiro",
           "value": 128680,
           "guild": "Interce"
         },
         {
-          "rank": 209,
+          "rank": 210,
           "name": "Sayume",
           "value": 128566,
           "guild": ""
         },
         {
-          "rank": 210,
+          "rank": 211,
           "name": "Cyllessil",
           "value": 128545,
           "guild": "Area51"
         },
         {
-          "rank": 211,
+          "rank": 212,
           "name": "ReinedeFleur",
           "value": 128205,
           "guild": "EL Kingdom 2"
         },
         {
-          "rank": 212,
+          "rank": 213,
           "name": "Hatsu Koi",
           "value": 128121,
           "guild": "Magic Style"
         },
         {
-          "rank": 213,
+          "rank": 214,
           "name": "Laura",
           "value": 127745,
           "guild": "Rivulet"
         },
         {
-          "rank": 214,
+          "rank": 215,
           "name": "Nella",
           "value": 127520,
           "guild": ""
         },
         {
-          "rank": 215,
+          "rank": 216,
           "name": "SmolFoxx",
           "value": 127424,
           "guild": "Idfc"
         },
         {
-          "rank": 216,
+          "rank": 217,
           "name": "\u15ea\u5c3a\u4e28\u5343\u3112\u4e47\u5c3a",
           "value": 127394,
           "guild": "Driftwood"
         },
         {
-          "rank": 217,
+          "rank": 218,
           "name": "Lisa",
           "value": 127235,
           "guild": "DEVOID"
         },
         {
-          "rank": 218,
+          "rank": 219,
           "name": "Zetta",
           "value": 127228,
           "guild": "Star Seers"
         },
         {
-          "rank": 219,
+          "rank": 220,
           "name": "Waverlyn",
           "value": 126664,
           "guild": "Red Dynasty"
         },
         {
-          "rank": 220,
+          "rank": 221,
           "name": "Scarlette",
           "value": 126408,
           "guild": "OctoNoodle"
         },
         {
-          "rank": 221,
+          "rank": 222,
           "name": "Xin Qi Lian",
           "value": 126128,
           "guild": "Exodia"
         },
         {
-          "rank": 222,
+          "rank": 223,
           "name": "euterpryon",
           "value": 125883,
           "guild": "Welton Glade"
         },
         {
-          "rank": 223,
+          "rank": 224,
           "name": "Alya",
           "value": 125269,
           "guild": "Smokethorn"
         },
         {
-          "rank": 224,
+          "rank": 225,
           "name": "prune",
           "value": 124751,
           "guild": "ARTEMIS"
         },
         {
-          "rank": 225,
+          "rank": 226,
           "name": "Dizthefrizz",
           "value": 124029,
           "guild": ""
         },
         {
-          "rank": 226,
+          "rank": 227,
           "name": "Moon",
           "value": 123651,
           "guild": "Capital"
         },
         {
-          "rank": 227,
+          "rank": 228,
           "name": "Hysmine",
           "value": 123242,
           "guild": "GDragon"
         },
         {
-          "rank": 228,
+          "rank": 229,
           "name": "Mystra",
           "value": 123230,
           "guild": "Strawbunnies"
         },
         {
-          "rank": 229,
+          "rank": 230,
           "name": "Deerina",
           "value": 122995,
           "guild": ""
         },
         {
-          "rank": 230,
+          "rank": 231,
           "name": "Saki Hanami",
           "value": 122816,
           "guild": ""
         },
         {
-          "rank": 231,
+          "rank": 232,
           "name": "Laviel",
           "value": 122805,
           "guild": "Coconuts"
         },
         {
-          "rank": 232,
+          "rank": 233,
           "name": "chubby bunni",
           "value": 122768,
           "guild": ""
         },
         {
-          "rank": 233,
+          "rank": 234,
           "name": "Hiraeth",
           "value": 122712,
           "guild": "Rivulet"
         },
         {
-          "rank": 234,
+          "rank": 235,
           "name": "MiaPhung",
           "value": 122269,
           "guild": "ANTHOS"
         },
         {
-          "rank": 235,
+          "rank": 236,
           "name": "Tati",
           "value": 121944,
           "guild": "BlackHawk"
         },
         {
-          "rank": 236,
+          "rank": 237,
           "name": "R\u1d00\u1d20\u1d07\u0274",
           "value": 121865,
           "guild": "Mosaic"
         },
         {
-          "rank": 237,
+          "rank": 238,
           "name": "Tar Mairon",
           "value": 121385,
           "guild": "Smokethorn"
         },
         {
-          "rank": 238,
+          "rank": 239,
           "name": "Katrina",
           "value": 121197,
           "guild": ""
         },
         {
-          "rank": 239,
+          "rank": 240,
           "name": "Luna",
           "value": 121008,
           "guild": "Midnight Sky"
         },
         {
-          "rank": 240,
+          "rank": 241,
           "name": "Deathaura",
           "value": 120746,
           "guild": "Angel Stars"
         },
         {
-          "rank": 241,
+          "rank": 242,
           "name": "Ruby Emerald",
           "value": 120011,
           "guild": ""
         },
         {
-          "rank": 242,
+          "rank": 243,
           "name": "Tracy",
           "value": 119963,
           "guild": ""
         },
         {
-          "rank": 243,
+          "rank": 244,
           "name": "Megara",
           "value": 118969,
           "guild": "Smokethorn"
         },
         {
-          "rank": 244,
+          "rank": 245,
           "name": "Corsica Mraw",
           "value": 118815,
           "guild": "Shadowmere"
         },
         {
-          "rank": 245,
+          "rank": 246,
           "name": "HenryNolan",
           "value": 118585,
           "guild": "ANTHOS"
         },
         {
-          "rank": 246,
+          "rank": 247,
           "name": "Zanmon",
           "value": 118342,
           "guild": ""
         },
         {
-          "rank": 247,
+          "rank": 248,
           "name": "Zavelv",
           "value": 118191,
           "guild": ""
         },
         {
-          "rank": 248,
+          "rank": 249,
           "name": "Earoon",
           "value": 116506,
           "guild": "Dragon Weyr"
         },
         {
-          "rank": 249,
+          "rank": 250,
           "name": "Myrdaling",
           "value": 114954,
           "guild": ""
         },
         {
-          "rank": 250,
+          "rank": 251,
           "name": "Cytega",
           "value": 114497,
           "guild": "Smokethorn"
         },
         {
-          "rank": 251,
+          "rank": 252,
           "name": "Fravs",
           "value": 113888,
           "guild": "sel lili"
         },
         {
-          "rank": 252,
+          "rank": 253,
           "name": "Charlotte",
           "value": 113698,
           "guild": "Skyloft"
         },
         {
-          "rank": 253,
+          "rank": 254,
           "name": "Rachel",
           "value": 113606,
           "guild": ""
         },
         {
-          "rank": 254,
+          "rank": 255,
           "name": "GoddessNyxxx",
           "value": 112820,
           "guild": "Dragon Weyr"
         },
         {
-          "rank": 255,
+          "rank": 256,
           "name": "Muggsie",
           "value": 112517,
           "guild": "Gear5Momo"
         },
         {
-          "rank": 256,
+          "rank": 257,
           "name": "Drizelda",
           "value": 112464,
           "guild": ""
         },
         {
-          "rank": 257,
+          "rank": 258,
           "name": "Tea",
           "value": 111392,
           "guild": "Breadfish"
         },
         {
-          "rank": 258,
+          "rank": 259,
           "name": "Bilky WospaV",
           "value": 110322,
           "guild": ""
         },
         {
-          "rank": 259,
+          "rank": 260,
           "name": "Abelladonus",
           "value": 108676,
           "guild": "TeamRocket"
         },
         {
-          "rank": 260,
+          "rank": 261,
           "name": "Camille",
           "value": 107483,
           "guild": "Crunchy Taco"
@@ -4058,7 +4070,7 @@
         {
           "rank": 2,
           "name": "ViolettaDoll",
-          "value": 2481,
+          "value": 2482,
           "guild": "HIGHGARDEN"
         },
         {
@@ -4070,13 +4082,13 @@
         {
           "rank": 4,
           "name": "BEANLOVER420",
-          "value": 2209,
+          "value": 2208,
           "guild": "Breadfish"
         },
         {
           "rank": 5,
           "name": "p00p00p00p",
-          "value": 1936,
+          "value": 1935,
           "guild": "Breadfish"
         },
         {
@@ -4088,31 +4100,31 @@
         {
           "rank": 7,
           "name": "spiderfeets",
-          "value": 1513,
+          "value": 1511,
           "guild": "H\u026a\u0262\u029cF\u1d0f\u0280\u1d07s\u1d1b"
         },
         {
           "rank": 8,
           "name": "Mikachuu",
-          "value": 1381,
+          "value": 1392,
           "guild": "Welton Glade"
         },
         {
           "rank": 9,
           "name": "AnxiousFarts",
-          "value": 1376,
+          "value": 1374,
           "guild": "Breadfish"
         },
         {
           "rank": 10,
           "name": "Aloy",
-          "value": 1156,
+          "value": 1155,
           "guild": "Breadfish"
         },
         {
           "rank": 11,
           "name": "Enznya",
-          "value": 640,
+          "value": 638,
           "guild": "Welton Glade"
         },
         {
@@ -4124,31 +4136,31 @@
         {
           "rank": 13,
           "name": "Nicky",
-          "value": 567,
+          "value": 578,
           "guild": "Midnight Sky"
         },
         {
           "rank": 14,
           "name": "Orino Akeno",
-          "value": 519,
+          "value": 518,
           "guild": "Capital"
         },
         {
           "rank": 15,
           "name": "WormTimeBaby",
-          "value": 501,
+          "value": 498,
           "guild": "Welton Glade"
         },
         {
           "rank": 16,
           "name": "xuanie",
-          "value": 472,
+          "value": 470,
           "guild": "Welton Glade"
         },
         {
           "rank": 17,
           "name": "erebus",
-          "value": 453,
+          "value": 452,
           "guild": "Breadfish"
         },
         {
@@ -4172,19 +4184,19 @@
         {
           "rank": 21,
           "name": "AliceMadCat",
-          "value": 332,
+          "value": 331,
           "guild": ""
         },
         {
           "rank": 22,
           "name": "Henley",
-          "value": 266,
+          "value": 265,
           "guild": "HIGHGARDEN"
         },
         {
           "rank": 23,
           "name": "Master",
-          "value": 262,
+          "value": 260,
           "guild": "HIGHGARDEN"
         },
         {
@@ -4214,7 +4226,7 @@
         {
           "rank": 28,
           "name": "Youlan",
-          "value": 181,
+          "value": 180,
           "guild": ""
         },
         {
@@ -4237,15 +4249,15 @@
         },
         {
           "rank": 32,
-          "name": "Aennyl",
-          "value": 121,
-          "guild": "XoXo"
-        },
-        {
-          "rank": 33,
           "name": "Karina Chan",
           "value": 120,
           "guild": "GenAtomics"
+        },
+        {
+          "rank": 33,
+          "name": "Aennyl",
+          "value": 119,
+          "guild": "XoXo"
         },
         {
           "rank": 34,
@@ -4286,13 +4298,13 @@
         {
           "rank": 40,
           "name": "Maitreeya",
-          "value": 67,
+          "value": 66,
           "guild": "Dreamy Queen"
         },
         {
           "rank": 41,
           "name": "Erin",
-          "value": 59,
+          "value": 62,
           "guild": "Dreamy Queen"
         },
         {
@@ -4322,26 +4334,26 @@
         {
           "rank": 46,
           "name": "Selina",
-          "value": 47,
+          "value": 46,
           "guild": "Ad Meliora"
         },
         {
           "rank": 47,
-          "name": "Mirielle",
-          "value": 44,
-          "guild": "Ashryver"
-        },
-        {
-          "rank": 48,
           "name": "Cryst\u03b1lR\u03b1in",
           "value": 43,
           "guild": "Smokethorn"
         },
         {
-          "rank": 49,
+          "rank": 48,
           "name": "Indigo",
           "value": 43,
           "guild": "Bunny Beans"
+        },
+        {
+          "rank": 49,
+          "name": "Mirielle",
+          "value": 43,
+          "guild": "Ashryver"
         },
         {
           "rank": 50,
@@ -4363,15 +4375,15 @@
         },
         {
           "rank": 53,
-          "name": "Elli",
-          "value": 37,
-          "guild": ""
-        },
-        {
-          "rank": 54,
           "name": "MitUchiha",
           "value": 37,
           "guild": "PapoteMalot3"
+        },
+        {
+          "rank": 54,
+          "name": "Elli",
+          "value": 36,
+          "guild": ""
         },
         {
           "rank": 55,
@@ -4383,7 +4395,7 @@
           "rank": 56,
           "name": "nantoka33",
           "value": 35,
-          "guild": "SanrioBliss"
+          "guild": ""
         },
         {
           "rank": 57,
@@ -4466,7 +4478,7 @@
         {
           "rank": 70,
           "name": "nyx",
-          "value": 26,
+          "value": 25,
           "guild": "Breadfish"
         },
         {
@@ -4531,15 +4543,15 @@
         },
         {
           "rank": 81,
-          "name": "Ariina",
-          "value": 21,
-          "guild": "Wildflower"
-        },
-        {
-          "rank": 82,
           "name": "Evangeline",
           "value": 21,
           "guild": "Driftwood"
+        },
+        {
+          "rank": 82,
+          "name": "Ariina",
+          "value": 20,
+          "guild": "Wildflower"
         },
         {
           "rank": 83,
@@ -4551,7 +4563,7 @@
           "rank": 84,
           "name": "Saccha Cere",
           "value": 20,
-          "guild": ""
+          "guild": "Breadfish"
         },
         {
           "rank": 85,
@@ -4579,57 +4591,57 @@
         },
         {
           "rank": 89,
-          "name": "Brian Spades",
-          "value": 18,
-          "guild": ""
-        },
-        {
-          "rank": 90,
           "name": "Elli Miku",
           "value": 18,
           "guild": "blossoms"
         },
         {
-          "rank": 91,
+          "rank": 90,
           "name": "L\u03c5\u03b7\u03b1",
           "value": 18,
           "guild": "\u591a\u4e91\u5c0f\u96e8"
         },
         {
-          "rank": 92,
+          "rank": 91,
           "name": "Pedro Pascal",
           "value": 18,
           "guild": "Stardust"
         },
         {
-          "rank": 93,
+          "rank": 92,
           "name": "Randomized",
           "value": 18,
           "guild": ""
         },
         {
-          "rank": 94,
-          "name": "Yunyu",
-          "value": 18,
-          "guild": ""
-        },
-        {
-          "rank": 95,
+          "rank": 93,
           "name": "Arsian",
           "value": 17,
           "guild": "Rivulet"
         },
         {
-          "rank": 96,
+          "rank": 94,
+          "name": "Brian Spades",
+          "value": 17,
+          "guild": ""
+        },
+        {
+          "rank": 95,
           "name": "Eigencat",
           "value": 17,
           "guild": ""
         },
         {
-          "rank": 97,
+          "rank": 96,
           "name": "Yuka lto",
           "value": 17,
           "guild": "Mosaic"
+        },
+        {
+          "rank": 97,
+          "name": "Yunyu",
+          "value": 17,
+          "guild": ""
         },
         {
           "rank": 98,
@@ -4813,21 +4825,21 @@
         },
         {
           "rank": 128,
-          "name": "Micchi",
-          "value": 11,
-          "guild": "Midnight Sky"
-        },
-        {
-          "rank": 129,
           "name": "Negar",
           "value": 11,
           "guild": "Mosaic"
         },
         {
-          "rank": 130,
+          "rank": 129,
           "name": "auzumel",
           "value": 11,
           "guild": "Seamrialhy"
+        },
+        {
+          "rank": 130,
+          "name": "Ding",
+          "value": 10,
+          "guild": "\u03b1q\u03c5\u03b5\u2113\u03b1rr\u03b5"
         },
         {
           "rank": 131,
@@ -4849,87 +4861,87 @@
         },
         {
           "rank": 134,
+          "name": "Micchi",
+          "value": 10,
+          "guild": "Midnight Sky"
+        },
+        {
+          "rank": 135,
           "name": "Miki",
           "value": 10,
           "guild": "DEVOID"
         },
         {
-          "rank": 135,
+          "rank": 136,
           "name": "RadEmpoleon",
           "value": 10,
           "guild": "Midnight Sky"
         },
         {
-          "rank": 136,
+          "rank": 137,
           "name": "sara",
           "value": 10,
           "guild": "Camp Bushido"
         },
         {
-          "rank": 137,
+          "rank": 138,
           "name": "An An",
           "value": 9,
           "guild": "Exodia"
         },
         {
-          "rank": 138,
+          "rank": 139,
           "name": "Cherry",
           "value": 9,
           "guild": "MAJESTICS"
         },
         {
-          "rank": 139,
+          "rank": 140,
           "name": "Ciel",
           "value": 9,
           "guild": "RuinedWaffle"
         },
         {
-          "rank": 140,
+          "rank": 141,
           "name": "Earoon",
           "value": 9,
           "guild": "Dragon Weyr"
         },
         {
-          "rank": 141,
+          "rank": 142,
           "name": "Kate",
           "value": 9,
           "guild": "Yaaas Queen"
         },
         {
-          "rank": 142,
+          "rank": 143,
           "name": "Kityankaa",
           "value": 9,
           "guild": "SweetTamago"
         },
         {
-          "rank": 143,
+          "rank": 144,
           "name": "Mystica",
           "value": 9,
           "guild": "SpaceOdyssey"
         },
         {
-          "rank": 144,
+          "rank": 145,
           "name": "Nella",
           "value": 9,
           "guild": ""
         },
         {
-          "rank": 145,
+          "rank": 146,
           "name": "Rachel",
           "value": 9,
           "guild": ""
         },
         {
-          "rank": 146,
+          "rank": 147,
           "name": "Viv",
           "value": 9,
           "guild": "Smokethorn"
-        },
-        {
-          "rank": 147,
-          "name": "Alice",
-          "value": 8,
-          "guild": "OrionNebula"
         },
         {
           "rank": 148,
@@ -4939,315 +4951,315 @@
         },
         {
           "rank": 149,
-          "name": "Artemesia",
-          "value": 8,
-          "guild": "Stardust"
-        },
-        {
-          "rank": 150,
           "name": "Centauri",
           "value": 8,
           "guild": "\u5f20\u5bb6\u754c"
         },
         {
-          "rank": 151,
+          "rank": 150,
           "name": "Charlotte",
           "value": 8,
           "guild": "Skyloft"
         },
         {
-          "rank": 152,
+          "rank": 151,
           "name": "Corsica Mraw",
           "value": 8,
           "guild": "Shadowmere"
         },
         {
-          "rank": 153,
-          "name": "Days",
-          "value": 8,
-          "guild": "blossoms"
-        },
-        {
-          "rank": 154,
+          "rank": 152,
           "name": "Hopefy",
           "value": 8,
           "guild": "Stardust"
         },
         {
-          "rank": 155,
+          "rank": 153,
           "name": "Journee",
           "value": 8,
           "guild": "Vorpals"
         },
         {
-          "rank": 156,
+          "rank": 154,
           "name": "Lori",
           "value": 8,
           "guild": "Capital"
         },
         {
-          "rank": 157,
+          "rank": 155,
           "name": "MiaPhung",
           "value": 8,
           "guild": "ANTHOS"
         },
         {
-          "rank": 158,
+          "rank": 156,
           "name": "SmolFoxx",
           "value": 8,
           "guild": "Idfc"
         },
         {
-          "rank": 159,
+          "rank": 157,
           "name": "Stephanie",
           "value": 8,
           "guild": "Witch Hazel"
         },
         {
-          "rank": 160,
+          "rank": 158,
           "name": "Valentina",
           "value": 8,
           "guild": "Rivulet"
         },
         {
-          "rank": 161,
+          "rank": 159,
           "name": "Zavelv",
           "value": 8,
           "guild": ""
         },
         {
-          "rank": 162,
+          "rank": 160,
           "name": "euterpryon",
           "value": 8,
           "guild": "Welton Glade"
         },
         {
-          "rank": 163,
+          "rank": 161,
           "name": "okayhyeran",
           "value": 8,
           "guild": ""
         },
         {
+          "rank": 162,
+          "name": "Alice",
+          "value": 7,
+          "guild": "OrionNebula"
+        },
+        {
+          "rank": 163,
+          "name": "Artemesia",
+          "value": 7,
+          "guild": "Stardust"
+        },
+        {
           "rank": 164,
+          "name": "Days",
+          "value": 7,
+          "guild": "blossoms"
+        },
+        {
+          "rank": 165,
           "name": "Ella Joy",
           "value": 7,
           "guild": "Capital"
         },
         {
-          "rank": 165,
+          "rank": 166,
           "name": "Hank Agnes",
           "value": 7,
           "guild": "Rivulet"
         },
         {
-          "rank": 166,
+          "rank": 167,
           "name": "Kagura",
           "value": 7,
           "guild": "Rivulet"
         },
         {
-          "rank": 167,
+          "rank": 168,
           "name": "Laviel",
           "value": 7,
           "guild": "Coconuts"
         },
         {
-          "rank": 168,
+          "rank": 169,
           "name": "Leon",
           "value": 7,
           "guild": "Seamrialhy"
         },
         {
-          "rank": 169,
+          "rank": 170,
           "name": "Mari",
           "value": 7,
           "guild": "blossoms"
         },
         {
-          "rank": 170,
+          "rank": 171,
           "name": "Megara",
           "value": 7,
           "guild": "Smokethorn"
         },
         {
-          "rank": 171,
+          "rank": 172,
           "name": "Mystra",
           "value": 7,
           "guild": "Strawbunnies"
         },
         {
-          "rank": 172,
+          "rank": 173,
           "name": "Tati",
           "value": 7,
           "guild": "BlackHawk"
         },
         {
-          "rank": 173,
+          "rank": 174,
           "name": "Tegan",
           "value": 7,
           "guild": ""
         },
         {
-          "rank": 174,
+          "rank": 175,
           "name": "Ali Leach",
           "value": 6,
           "guild": "Exodia"
         },
         {
-          "rank": 175,
+          "rank": 176,
           "name": "Celeste",
           "value": 6,
           "guild": "meal"
         },
         {
-          "rank": 176,
+          "rank": 177,
           "name": "Diana Garcia",
           "value": 6,
           "guild": "DragonsLayer"
         },
         {
-          "rank": 177,
+          "rank": 178,
           "name": "Haruko Rai",
           "value": 6,
           "guild": "HAPPINESS 2"
         },
         {
-          "rank": 178,
+          "rank": 179,
           "name": "HeartQueen",
           "value": 6,
           "guild": "Exodia"
         },
         {
-          "rank": 179,
+          "rank": 180,
           "name": "Luna",
           "value": 6,
           "guild": "Midnight Sky"
         },
         {
-          "rank": 180,
+          "rank": 181,
           "name": "Luna Sho",
           "value": 6,
           "guild": ""
         },
         {
-          "rank": 181,
+          "rank": 182,
           "name": "Moon",
           "value": 6,
           "guild": "Capital"
         },
         {
-          "rank": 182,
+          "rank": 183,
           "name": "R\u1d00\u1d20\u1d07\u0274",
           "value": 6,
           "guild": "Mosaic"
         },
         {
-          "rank": 183,
+          "rank": 184,
           "name": "SardonyxRizz",
           "value": 6,
           "guild": "Welton Glade"
         },
         {
-          "rank": 184,
+          "rank": 185,
           "name": "Soreya",
           "value": 6,
           "guild": "CubbyNeko"
         },
         {
-          "rank": 185,
+          "rank": 186,
           "name": "Tar Mairon",
           "value": 6,
           "guild": "Smokethorn"
         },
         {
-          "rank": 186,
+          "rank": 187,
           "name": "Trillium Mal",
           "value": 6,
           "guild": "GDragon"
         },
         {
-          "rank": 187,
+          "rank": 188,
           "name": "iAkiraX",
           "value": 6,
           "guild": "\u5f20\u5bb6\u754c"
         },
         {
-          "rank": 188,
+          "rank": 189,
           "name": "B\u00e9Ti\u1ebfn",
           "value": 5,
           "guild": "OldHats"
         },
         {
-          "rank": 189,
+          "rank": 190,
           "name": "Emily",
           "value": 5,
           "guild": "shapeshifter"
         },
         {
-          "rank": 190,
+          "rank": 191,
           "name": "Helianthus",
           "value": 5,
           "guild": "STARburst"
         },
         {
-          "rank": 191,
+          "rank": 192,
           "name": "Hiraeth",
           "value": 5,
           "guild": "Rivulet"
         },
         {
-          "rank": 192,
+          "rank": 193,
           "name": "Lottie la",
           "value": 5,
           "guild": "PATD"
         },
         {
-          "rank": 193,
+          "rank": 194,
           "name": "Nevaro",
           "value": 5,
           "guild": ""
         },
         {
-          "rank": 194,
+          "rank": 195,
           "name": "Nimdock",
           "value": 5,
           "guild": "Interce"
         },
         {
-          "rank": 195,
+          "rank": 196,
           "name": "Ruby Lissa",
           "value": 5,
           "guild": "Capital"
         },
         {
-          "rank": 196,
+          "rank": 197,
           "name": "Silverivy13",
           "value": 5,
           "guild": "trinity"
         },
         {
-          "rank": 197,
+          "rank": 198,
           "name": "Waverlyn",
           "value": 5,
           "guild": "Red Dynasty"
         },
         {
-          "rank": 198,
+          "rank": 199,
           "name": "mizukichan",
           "value": 5,
           "guild": "Dreamy Queen"
         },
         {
-          "rank": 199,
+          "rank": 200,
           "name": "Abelladonus",
           "value": 4,
           "guild": "TeamRocket"
-        },
-        {
-          "rank": 200,
-          "name": "Ai Chizue",
-          "value": 4,
-          "guild": "Dreamy Angel"
         },
         {
           "rank": 201,
@@ -5317,207 +5329,207 @@
         },
         {
           "rank": 212,
+          "name": "Ai Chizue",
+          "value": 3,
+          "guild": "Dreamy Angel"
+        },
+        {
+          "rank": 213,
           "name": "Deerina",
           "value": 3,
           "guild": ""
         },
         {
-          "rank": 213,
+          "rank": 214,
           "name": "Denice",
           "value": 3,
           "guild": ""
         },
         {
-          "rank": 214,
+          "rank": 215,
           "name": "Drizelda",
           "value": 3,
           "guild": ""
         },
         {
-          "rank": 215,
+          "rank": 216,
           "name": "HALINDAW",
           "value": 3,
           "guild": "Dreamy Angel"
         },
         {
-          "rank": 216,
+          "rank": 217,
           "name": "Hasmorebooks",
           "value": 3,
           "guild": ""
         },
         {
-          "rank": 217,
+          "rank": 218,
           "name": "Hatsu Koi",
           "value": 3,
           "guild": "Magic Style"
         },
         {
-          "rank": 218,
+          "rank": 219,
           "name": "Helena",
           "value": 3,
           "guild": "Secret Magic"
         },
         {
-          "rank": 219,
+          "rank": 220,
           "name": "Illia",
           "value": 3,
           "guild": ""
         },
         {
-          "rank": 220,
+          "rank": 221,
           "name": "Julie",
           "value": 3,
           "guild": ""
         },
         {
-          "rank": 221,
+          "rank": 222,
           "name": "LadyNyoko",
           "value": 3,
           "guild": "HIGHGARDEN"
         },
         {
-          "rank": 222,
+          "rank": 223,
           "name": "Laran",
           "value": 3,
           "guild": "MelonPan"
         },
         {
-          "rank": 223,
+          "rank": 224,
           "name": "Laura",
           "value": 3,
           "guild": "Rivulet"
         },
         {
-          "rank": 224,
+          "rank": 225,
           "name": "Myrdaling",
           "value": 3,
           "guild": ""
         },
         {
-          "rank": 225,
+          "rank": 226,
           "name": "Rhies",
           "value": 3,
           "guild": "Faeryland"
         },
         {
-          "rank": 226,
+          "rank": 227,
           "name": "Ruby Emerald",
           "value": 3,
           "guild": ""
         },
         {
-          "rank": 227,
+          "rank": 228,
           "name": "Scarlette",
           "value": 3,
           "guild": "OctoNoodle"
         },
         {
-          "rank": 228,
+          "rank": 229,
           "name": "YuzukiSanae",
           "value": 3,
           "guild": "GDragon"
         },
         {
-          "rank": 229,
+          "rank": 230,
           "name": "abcfuxq",
           "value": 3,
           "guild": "HAL"
         },
         {
-          "rank": 230,
+          "rank": 231,
           "name": "AquaGirl",
           "value": 2,
           "guild": "SquirtyGuns"
         },
         {
-          "rank": 231,
+          "rank": 232,
           "name": "Bilky WospaV",
           "value": 2,
           "guild": ""
         },
         {
-          "rank": 232,
+          "rank": 233,
           "name": "Fravs",
           "value": 2,
           "guild": "sel lili"
         },
         {
-          "rank": 233,
+          "rank": 234,
           "name": "Lisa",
           "value": 2,
           "guild": "DEVOID"
         },
         {
-          "rank": 234,
+          "rank": 235,
           "name": "Sapphiro",
           "value": 2,
           "guild": "Interce"
         },
         {
-          "rank": 235,
+          "rank": 236,
+          "name": "Unknown101",
+          "value": 2,
+          "guild": "GDragon"
+        },
+        {
+          "rank": 237,
           "name": "Yeska",
           "value": 2,
           "guild": ""
         },
         {
-          "rank": 236,
+          "rank": 238,
           "name": "Zetta",
           "value": 2,
           "guild": "Star Seers"
         },
         {
-          "rank": 237,
+          "rank": 239,
           "name": "newtbaby84",
           "value": 2,
           "guild": ""
         },
         {
-          "rank": 238,
+          "rank": 240,
           "name": "orke",
           "value": 2,
           "guild": "Gemmy"
         },
         {
-          "rank": 239,
-          "name": "vatyra",
-          "value": 2,
-          "guild": "RuinedWaffle"
-        },
-        {
-          "rank": 240,
+          "rank": 241,
           "name": "xyz",
           "value": 2,
           "guild": ""
         },
         {
-          "rank": 241,
+          "rank": 242,
           "name": "AgusWindy",
           "value": 1,
           "guild": "Crystalli"
         },
         {
-          "rank": 242,
+          "rank": 243,
           "name": "Camille",
           "value": 1,
           "guild": "Crunchy Taco"
         },
         {
-          "rank": 243,
+          "rank": 244,
           "name": "Cytega",
           "value": 1,
           "guild": "Smokethorn"
         },
         {
-          "rank": 244,
+          "rank": 245,
           "name": "Deathaura",
           "value": 1,
           "guild": "Angel Stars"
-        },
-        {
-          "rank": 245,
-          "name": "Ding",
-          "value": 1,
-          "guild": "\u03b1q\u03c5\u03b5\u2113\u03b1rr\u03b5"
         },
         {
           "rank": 246,
@@ -5605,6 +5617,12 @@
         },
         {
           "rank": 260,
+          "name": "vatyra",
+          "value": 1,
+          "guild": "RuinedWaffle"
+        },
+        {
+          "rank": 261,
           "name": "\u15ea\u5c3a\u4e28\u5343\u3112\u4e47\u5c3a",
           "value": 1,
           "guild": "Driftwood"
