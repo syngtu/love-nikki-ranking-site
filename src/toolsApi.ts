@@ -66,3 +66,67 @@ export function downloadTextFile(filename: string, content: string) {
   link.click();
   URL.revokeObjectURL(url);
 }
+
+// Set once the potential ranks Lambda (love-nikki-tools/public_tools/potential_ranks) is deployed.
+export const POTENTIAL_RANKS_API_URL = "";
+
+const MAX_CLOTHES_DATE_BYTES = 4_000_000;
+
+export type PotentialRanksModeSummary = {
+  current_points: number;
+  potential_points: number;
+  points_jump: number;
+  current_rank: number | null;
+  potential_rank: number | null;
+  rank_jump: number | null;
+};
+
+export type PotentialRanksMode = "story" | "commission";
+
+export type PotentialRanks = {
+  summary: Record<PotentialRanksMode, PotentialRanksModeSummary>;
+  csv: Record<PotentialRanksMode, string>;
+};
+
+export type PotentialRanksResult =
+  | { ok: true; potentialRanks: PotentialRanks }
+  | { ok: false; message: string };
+
+export function accountIdFromFileName(fileName: string): string {
+  return fileName.match(/clothes_date(\d+)/)?.[1] ?? "";
+}
+
+export async function requestPotentialRanks(
+  clothesDateFile: File,
+  accountId: string,
+): Promise<PotentialRanksResult> {
+  if (!POTENTIAL_RANKS_API_URL) {
+    return { ok: false, message: "This tool isn't available yet." };
+  }
+  if (clothesDateFile.size > MAX_CLOTHES_DATE_BYTES) {
+    return { ok: false, message: "That file is too large to be a clothes_date file." };
+  }
+
+  let response: Response;
+  try {
+    response = await fetch(POTENTIAL_RANKS_API_URL, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ clothesDate: await clothesDateFile.text(), userId: accountId }),
+    });
+  } catch {
+    return { ok: false, message: "Couldn't reach the server. Check your connection and try again." };
+  }
+
+  if (response.ok) {
+    return { ok: true, potentialRanks: (await response.json()) as PotentialRanks };
+  }
+  switch (response.status) {
+    case 400:
+      return { ok: false, message: "That doesn't look like a clothes_date file, or the account ID isn't a number." };
+    case 429:
+      return { ok: false, message: "The tool is busy right now. Please try again in a minute." };
+    default:
+      return { ok: false, message: "Something went wrong. Please try again later." };
+  }
+}

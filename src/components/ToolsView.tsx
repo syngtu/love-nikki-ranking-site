@@ -1,5 +1,13 @@
-import { useState, type FormEvent } from "react";
-import { downloadTextFile, requestClothesDate } from "../toolsApi";
+import { useState, type ChangeEvent, type FormEvent } from "react";
+import { formatScore } from "../data";
+import {
+  accountIdFromFileName,
+  downloadTextFile,
+  requestClothesDate,
+  requestPotentialRanks,
+  type PotentialRanks,
+  type PotentialRanksMode,
+} from "../toolsApi";
 
 type RequestStatus =
   | { kind: "idle" }
@@ -80,6 +88,136 @@ function GetClothesDateForm() {
   );
 }
 
+const POTENTIAL_RANKS_MODES: { mode: PotentialRanksMode; label: string }[] = [
+  { mode: "story", label: "Story" },
+  { mode: "commission", label: "Commission" },
+];
+
+type PotentialRanksStatus =
+  | { kind: "idle" }
+  | { kind: "loading" }
+  | { kind: "success"; potentialRanks: PotentialRanks; accountId: string }
+  | { kind: "error"; message: string };
+
+function formatRank(rank: number | null): string {
+  return rank === null ? "—" : `#${rank}`;
+}
+
+function formatGain(gain: number | null): string {
+  if (gain === null) return "—";
+  return gain > 0 ? `+${formatScore(gain)}` : formatScore(gain);
+}
+
+function PotentialRanksSummary({ potentialRanks, accountId }: { potentialRanks: PotentialRanks; accountId: string }) {
+  return (
+    <div className="potential-ranks-result">
+      <table className="stage-table potential-ranks-table">
+        <thead>
+          <tr>
+            <th>Mode</th>
+            <th>Current points</th>
+            <th>Potential points</th>
+            <th>Points gained</th>
+            <th>Current overall rank</th>
+            <th>Potential overall rank</th>
+            <th>Places gained</th>
+          </tr>
+        </thead>
+        <tbody>
+          {POTENTIAL_RANKS_MODES.map(({ mode, label }) => {
+            const summary = potentialRanks.summary[mode];
+            return (
+              <tr key={mode}>
+                <td>{label}</td>
+                <td className="score">{formatScore(summary.current_points)}</td>
+                <td className="score">{formatScore(summary.potential_points)}</td>
+                <td>{formatGain(summary.points_jump)}</td>
+                <td>{formatRank(summary.current_rank)}</td>
+                <td>{formatRank(summary.potential_rank)}</td>
+                <td>{formatGain(summary.rank_jump)}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <div className="potential-ranks-downloads">
+        {POTENTIAL_RANKS_MODES.map(({ mode, label }) => (
+          <button
+            key={mode}
+            type="button"
+            className="tool-submit"
+            onClick={() => downloadTextFile(`potential_ranks_${mode}_${accountId}.csv`, potentialRanks.csv[mode])}
+          >
+            Download {label.toLowerCase()} CSV
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function FindPotentialRanksForm() {
+  const [clothesDateFile, setClothesDateFile] = useState<File | null>(null);
+  const [accountId, setAccountId] = useState("");
+  const [status, setStatus] = useState<PotentialRanksStatus>({ kind: "idle" });
+
+  const handleFileChange = (event: ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0] ?? null;
+    setClothesDateFile(file);
+    setAccountId(file ? accountIdFromFileName(file.name) : "");
+    setStatus({ kind: "idle" });
+  };
+
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (!clothesDateFile) return;
+    setStatus({ kind: "loading" });
+    const result = await requestPotentialRanks(clothesDateFile, accountId);
+    setStatus(
+      result.ok
+        ? { kind: "success", potentialRanks: result.potentialRanks, accountId }
+        : { kind: "error", message: result.message },
+    );
+  };
+
+  const isLoading = status.kind === "loading";
+
+  return (
+    <>
+      <form className="tool-form" onSubmit={handleSubmit}>
+        <label className="tool-field">
+          clothes_date file
+          <input type="file" onChange={handleFileChange} required disabled={isLoading} />
+        </label>
+        <label className="tool-field">
+          Account ID
+          <input
+            type="text"
+            inputMode="numeric"
+            pattern="[0-9]+"
+            title="Your account ID: the number at the end of the clothes_date file name"
+            value={accountId}
+            onChange={(event) => setAccountId(event.target.value.trim())}
+            required
+            disabled={isLoading}
+          />
+        </label>
+        <button type="submit" className="tool-submit" disabled={isLoading}>
+          {isLoading ? "Calculating… (this can take up to a minute)" : "Find potential ranks"}
+        </button>
+        {status.kind === "error" && (
+          <p className="tool-status tool-status--error" role="status">
+            {status.message}
+          </p>
+        )}
+      </form>
+      {status.kind === "success" && (
+        <PotentialRanksSummary potentialRanks={status.potentialRanks} accountId={status.accountId} />
+      )}
+    </>
+  );
+}
+
 export function ToolsView() {
   return (
     <article className="about">
@@ -118,6 +256,27 @@ export function ToolsView() {
               </li>
             </ul>
             <GetClothesDateForm />
+          </div>
+        </section>
+        <section className="about-section">
+          <h3 className="about-section-title">Find potential ranks</h3>
+          <div className="about-section-body">
+            <p>
+              Find the best stages for you to rank on. Assumes perfect skill
+              use, max level Charm and Smile, and active Wishing Star and max
+              level 'Cloud Adventure' book for commissions. All scores are
+              rounded to the nearest 100 for display purposes. Due to the game
+              having a 1% randomiser for each attribute, even with perfect skill
+              use your final score may differ. Does not take into account
+              commission blacklists.
+            </p>
+            <p>
+              Upload the <code>clothes_date</code> file from the tool above. Your
+              account ID is filled in from the file name. You'll see how many
+              leaderboard points and places you could gain, and can download a
+              CSV per mode listing every stage.
+            </p>
+            <FindPotentialRanksForm />
           </div>
         </section>
       </div>
