@@ -622,6 +622,29 @@ button {
   color: #c0392b;
 }
 
+.potential-ranks-result {
+  margin-top: 1.25rem;
+  overflow-x: auto;
+}
+
+.stage-table.potential-ranks-table {
+  table-layout: auto;
+}
+
+.stage-table.potential-ranks-table th:first-child,
+.stage-table.potential-ranks-table td:first-child,
+.stage-table.potential-ranks-table th:last-child,
+.stage-table.potential-ranks-table td:last-child {
+  width: auto;
+}
+
+.potential-ranks-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 0.85rem;
+}
+
 /* Data Viz */
 .data-viz-controls {
   display: flex;
