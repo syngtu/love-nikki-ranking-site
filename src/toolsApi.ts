@@ -15,6 +15,12 @@ function minutesUntil(seconds: number): string {
   return `${minutes} minute${minutes === 1 ? "" : "s"}`;
 }
 
+function rateLimitMessage(retryAfterSeconds: unknown): string {
+  return typeof retryAfterSeconds === "number"
+    ? `You've reached the limit of 5 requests in 20 minutes. Try again in ${minutesUntil(retryAfterSeconds)}.`
+    : "You've reached the limit of 5 requests in 20 minutes. Try again later.";
+}
+
 export async function requestClothesDate(
   email: string,
   password: string,
@@ -48,9 +54,7 @@ function errorMessageForStatus(status: number, retryAfterSeconds: unknown): stri
     case 401:
       return "Login failed. Check your email and password, and that email/password login is enabled on your account.";
     case 429:
-      return typeof retryAfterSeconds === "number"
-        ? `You've reached the limit of 5 requests in 20 minutes. Try again in ${minutesUntil(retryAfterSeconds)}.`
-        : "You've reached the limit of 5 requests in 20 minutes. Try again later.";
+      return rateLimitMessage(retryAfterSeconds);
     case 502:
       return "Couldn't reach the Love Nikki servers. Please try again later.";
     default:
@@ -67,8 +71,7 @@ export function downloadTextFile(filename: string, content: string) {
   URL.revokeObjectURL(url);
 }
 
-// Set once the potential ranks Lambda (love-nikki-tools/public_tools/potential_ranks) is deployed.
-export const POTENTIAL_RANKS_API_URL = "";
+export const POTENTIAL_RANKS_API_URL = "https://fi6szv5wkdoknqnvv5rr4j7bpe0qcmwt.lambda-url.ap-southeast-2.on.aws/";
 
 const MAX_CLOTHES_DATE_BYTES = 4_000_000;
 
@@ -118,14 +121,15 @@ export async function requestPotentialRanks(
     return { ok: false, message: "Couldn't reach the server. Check your connection and try again." };
   }
 
+  const body = await response.json().catch(() => ({}));
   if (response.ok) {
-    return { ok: true, potentialRanks: (await response.json()) as PotentialRanks };
+    return { ok: true, potentialRanks: body as PotentialRanks };
   }
   switch (response.status) {
     case 400:
       return { ok: false, message: "That doesn't look like a clothes_date file, or the account ID isn't a number." };
     case 429:
-      return { ok: false, message: "The tool is busy right now. Please try again in a minute." };
+      return { ok: false, message: rateLimitMessage(body.retry_after_seconds) };
     default:
       return { ok: false, message: "Something went wrong. Please try again later." };
   }

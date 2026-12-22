@@ -272,8 +272,8 @@ export function ToolsView() {
               level 'Cloud Adventure' book for commissions. All scores are
               rounded to the nearest 100 for display purposes. Due to the game
               having a 1% randomiser for each attribute, even with perfect skill
-              use your final score may differ. Does not take into account
-              commission blacklists.
+              use your final score may differ. Commission blacklists may be
+              incomplete or inaccurate.
             </p>
             <p>
               Upload the <code>clothes_date</code> file from the tool above. Your
@@ -282,8 +282,14 @@ export function ToolsView() {
               CSV per mode listing every stage.
             </p>
             <p>
-              It usually takes 10–30 seconds.
+              It can take up to a minute.
             </p>
+            <ul>
+              <li>
+                You can make up to <strong>5 requests every 20 minutes</strong>.
+                Failed requests count towards this limit.
+              </li>
+            </ul>
             <FindPotentialRanksForm />
           </div>
         </section>
