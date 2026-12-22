@@ -639,10 +639,15 @@ button {
 }
 
 .potential-ranks-downloads {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   gap: 0.65rem;
+  width: fit-content;
   margin-top: 0.85rem;
+}
+
+.potential-ranks-downloads .tool-submit {
+  align-self: stretch;
 }
 
 /* Data Viz */
