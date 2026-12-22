@@ -1,7 +1,6 @@
 import { useState, type ChangeEvent, type FormEvent } from "react";
 import { formatScore } from "../data";
 import {
-  accountIdFromFileName,
   downloadTextFile,
   requestClothesDate,
   requestPotentialRanks,
@@ -158,13 +157,11 @@ function PotentialRanksSummary({ potentialRanks, accountId }: { potentialRanks: 
 
 function FindPotentialRanksForm() {
   const [clothesDateFile, setClothesDateFile] = useState<File | null>(null);
-  const [accountId, setAccountId] = useState("");
   const [status, setStatus] = useState<PotentialRanksStatus>({ kind: "idle" });
 
   const handleFileChange = (event: ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0] ?? null;
     setClothesDateFile(file);
-    setAccountId(file ? accountIdFromFileName(file.name) : "");
     setStatus({ kind: "idle" });
   };
 
@@ -172,10 +169,10 @@ function FindPotentialRanksForm() {
     event.preventDefault();
     if (!clothesDateFile) return;
     setStatus({ kind: "loading" });
-    const result = await requestPotentialRanks(clothesDateFile, accountId);
+    const result = await requestPotentialRanks(clothesDateFile);
     setStatus(
       result.ok
-        ? { kind: "success", potentialRanks: result.potentialRanks, accountId }
+        ? { kind: "success", potentialRanks: result.potentialRanks, accountId: result.accountId }
         : { kind: "error", message: result.message },
     );
   };
@@ -188,19 +185,6 @@ function FindPotentialRanksForm() {
         <label className="tool-field">
           clothes_date file
           <input type="file" onChange={handleFileChange} required disabled={isLoading} />
-        </label>
-        <label className="tool-field">
-          Account ID
-          <input
-            type="text"
-            inputMode="numeric"
-            pattern="[0-9]+"
-            title="Your account ID: the number at the end of the clothes_date file name"
-            value={accountId}
-            onChange={(event) => setAccountId(event.target.value.trim())}
-            required
-            disabled={isLoading}
-          />
         </label>
         <button type="submit" className="tool-submit" disabled={isLoading}>
           Find potential ranks
@@ -267,10 +251,9 @@ export function ToolsView() {
           <h3 className="about-section-title">Find potential ranks</h3>
           <div className="about-section-body">
             <p>
-              Find the best stages for you to rank on. Upload your <code>clothes_date</code> file. You can get this from the tool above or any other method of your choice. Your
-              account ID is filled in from the file name. You'll see how many
-              leaderboard points and places you could gain, and can download a
-              CSV per mode listing every stage.
+              Find the best stages for you to rank on. Upload your <code>clothes_date</code> file. You can get this from the tool above or any other method of your choice. You'll see how many
+              leaderboard points and places you could gain, and be able to download
+              CSVs of the breakdowns of your story and commission stages.
             </p>
             <ul>
               <li>Assumes perfect skill use, max level Charm and Smile, and active Wishing Star and max level 'Cloud Adventure' book for commissions.</li>

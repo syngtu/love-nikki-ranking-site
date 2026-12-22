@@ -92,22 +92,23 @@ export type PotentialRanks = {
 };
 
 export type PotentialRanksResult =
-  | { ok: true; potentialRanks: PotentialRanks }
+  | { ok: true; potentialRanks: PotentialRanks; accountId: string }
   | { ok: false; message: string };
 
-export function accountIdFromFileName(fileName: string): string {
-  return fileName.match(/clothes_date(\d+)/)?.[1] ?? "";
+function accountIdFromFileName(fileName: string): string | undefined {
+  return fileName.match(/clothes_date(\d+)/)?.[1];
 }
 
-export async function requestPotentialRanks(
-  clothesDateFile: File,
-  accountId: string,
-): Promise<PotentialRanksResult> {
+export async function requestPotentialRanks(clothesDateFile: File): Promise<PotentialRanksResult> {
   if (!POTENTIAL_RANKS_API_URL) {
     return { ok: false, message: "This tool isn't available yet." };
   }
   if (clothesDateFile.size > MAX_CLOTHES_DATE_BYTES) {
     return { ok: false, message: "That file is too large to be a clothes_date file." };
+  }
+  const accountId = accountIdFromFileName(clothesDateFile.name);
+  if (!accountId) {
+    return { ok: false, message: "The file name must include your account ID, like clothes_date12345678." };
   }
 
   let response: Response;
@@ -123,11 +124,11 @@ export async function requestPotentialRanks(
 
   const body = await response.json().catch(() => ({}));
   if (response.ok) {
-    return { ok: true, potentialRanks: body as PotentialRanks };
+    return { ok: true, potentialRanks: body as PotentialRanks, accountId };
   }
   switch (response.status) {
     case 400:
-      return { ok: false, message: "That doesn't look like a clothes_date file, or the account ID isn't a number." };
+      return { ok: false, message: "That doesn't look like a clothes_date file." };
     case 429:
       return { ok: false, message: rateLimitMessage(body.retry_after_seconds) };
     default:
