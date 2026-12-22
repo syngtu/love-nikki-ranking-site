@@ -267,7 +267,10 @@ export function ToolsView() {
           <h3 className="about-section-title">Find potential ranks</h3>
           <div className="about-section-body">
             <p>
-              Find the best stages for you to rank on.
+              Find the best stages for you to rank on. Upload your <code>clothes_date</code> file. You can get this from the tool above or any other method of your choice. Your
+              account ID is filled in from the file name. You'll see how many
+              leaderboard points and places you could gain, and can download a
+              CSV per mode listing every stage.
             </p>
             <ul>
               <li>Assumes perfect skill use, max level Charm and Smile, and active Wishing Star and max level 'Cloud Adventure' book for commissions.</li>
@@ -280,12 +283,6 @@ export function ToolsView() {
                 Failed requests count towards this limit.
               </li>
             </ul>
-            <p>
-              Upload your <code>clothes_date</code> file. You can get this from the tool above or any other method of your choice. Your
-              account ID is filled in from the file name. You'll see how many
-              leaderboard points and places you could gain, and can download a
-              CSV per mode listing every stage.
-            </p>
             <FindPotentialRanksForm />
           </div>
         </section>
