@@ -30,20 +30,21 @@ export function SearchableSelect({ label, value, options, onChange }: Props) {
     });
   }, [options, query]);
 
-  useEffect(() => {
+  const changeOpen = (isOpen: boolean) => {
+    setOpen(isOpen);
     setHighlightIndex(0);
-  }, [query, open]);
+    if (!isOpen) setQuery("");
+  };
 
-  useEffect(() => {
-    if (!open) {
-      setQuery("");
-    }
-  }, [open]);
+  const changeQuery = (nextQuery: string) => {
+    setQuery(nextQuery);
+    setHighlightIndex(0);
+  };
 
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
       if (containerRef.current && !containerRef.current.contains(e.target as Node)) {
-        setOpen(false);
+        changeOpen(false);
       }
     };
     document.addEventListener("mousedown", handleClickOutside);
@@ -52,14 +53,13 @@ export function SearchableSelect({ label, value, options, onChange }: Props) {
 
   const selectOption = (opt: SearchableSelectOption) => {
     onChange(opt.value);
-    setOpen(false);
-    setQuery("");
+    changeOpen(false);
   };
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (!open) {
       if (e.key === "ArrowDown" || e.key === "Enter") {
-        setOpen(true);
+        changeOpen(true);
         e.preventDefault();
       }
       return;
@@ -75,7 +75,7 @@ export function SearchableSelect({ label, value, options, onChange }: Props) {
       e.preventDefault();
       selectOption(filtered[highlightIndex]);
     } else if (e.key === "Escape") {
-      setOpen(false);
+      changeOpen(false);
     }
   };
 
@@ -88,17 +88,19 @@ export function SearchableSelect({ label, value, options, onChange }: Props) {
           className="searchable-select-input"
           value={open ? query : selectedLabel}
           onChange={(e) => {
-            setQuery(e.target.value);
+            changeQuery(e.target.value);
             if (!open) setOpen(true);
           }}
-          onFocus={() => setOpen(true)}
+          onFocus={() => {
+            if (!open) changeOpen(true);
+          }}
           onKeyDown={handleKeyDown}
           placeholder="Search..."
         />
         <button
           type="button"
           className="searchable-select-toggle"
-          onClick={() => setOpen((o) => !o)}
+          onClick={() => changeOpen(!open)}
           aria-label="Toggle dropdown"
         >
           ▾

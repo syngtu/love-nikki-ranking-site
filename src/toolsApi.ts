@@ -15,6 +15,12 @@ function minutesUntil(seconds: number): string {
   return `${minutes} minute${minutes === 1 ? "" : "s"}`;
 }
 
+function rateLimitMessage(retryAfterSeconds: unknown): string {
+  return typeof retryAfterSeconds === "number"
+    ? `You've reached the limit of 5 requests in 20 minutes. Try again in ${minutesUntil(retryAfterSeconds)}.`
+    : "You've reached the limit of 5 requests in 20 minutes. Try again later.";
+}
+
 export async function requestClothesDate(
   email: string,
   password: string,
@@ -48,9 +54,7 @@ function errorMessageForStatus(status: number, retryAfterSeconds: unknown): stri
     case 401:
       return "Login failed. Check your email and password, and that email/password login is enabled on your account.";
     case 429:
-      return typeof retryAfterSeconds === "number"
-        ? `You've reached the limit of 5 requests in 20 minutes. Try again in ${minutesUntil(retryAfterSeconds)}.`
-        : "You've reached the limit of 5 requests in 20 minutes. Try again later.";
+      return rateLimitMessage(retryAfterSeconds);
     case 502:
       return "Couldn't reach the Love Nikki servers. Please try again later.";
     default:
@@ -65,4 +69,68 @@ export function downloadTextFile(filename: string, content: string) {
   link.download = filename;
   link.click();
   URL.revokeObjectURL(url);
+}
+
+export const POTENTIAL_RANKS_API_URL = "https://fi6szv5wkdoknqnvv5rr4j7bpe0qcmwt.lambda-url.ap-southeast-2.on.aws/";
+
+const MAX_CLOTHES_DATE_BYTES = 4_000_000;
+
+export type PotentialRanksModeSummary = {
+  current_points: number;
+  potential_points: number;
+  points_jump: number;
+  current_rank: number | null;
+  potential_rank: number | null;
+  rank_jump: number | null;
+};
+
+export type PotentialRanksMode = "story" | "commission";
+
+export type PotentialRanks = {
+  summary: Record<PotentialRanksMode, PotentialRanksModeSummary>;
+  csv: Record<PotentialRanksMode, string>;
+};
+
+export type PotentialRanksResult =
+  | { ok: true; potentialRanks: PotentialRanks }
+  | { ok: false; message: string };
+
+export function accountIdFromFileName(fileName: string): string {
+  return fileName.match(/clothes_date(\d+)/)?.[1] ?? "";
+}
+
+export async function requestPotentialRanks(
+  clothesDateFile: File,
+  accountId: string,
+): Promise<PotentialRanksResult> {
+  if (!POTENTIAL_RANKS_API_URL) {
+    return { ok: false, message: "This tool isn't available yet." };
+  }
+  if (clothesDateFile.size > MAX_CLOTHES_DATE_BYTES) {
+    return { ok: false, message: "That file is too large to be a clothes_date file." };
+  }
+
+  let response: Response;
+  try {
+    response = await fetch(POTENTIAL_RANKS_API_URL, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ clothesDate: await clothesDateFile.text(), userId: accountId }),
+    });
+  } catch {
+    return { ok: false, message: "Couldn't reach the server. Check your connection and try again." };
+  }
+
+  const body = await response.json().catch(() => ({}));
+  if (response.ok) {
+    return { ok: true, potentialRanks: body as PotentialRanks };
+  }
+  switch (response.status) {
+    case 400:
+      return { ok: false, message: "That doesn't look like a clothes_date file, or the account ID isn't a number." };
+    case 429:
+      return { ok: false, message: rateLimitMessage(body.retry_after_seconds) };
+    default:
+      return { ok: false, message: "Something went wrong. Please try again later." };
+  }
 }
