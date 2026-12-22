@@ -251,8 +251,7 @@ export function ToolsView() {
           <h3 className="about-section-title">Find potential ranks</h3>
           <div className="about-section-body">
             <p>
-              Find the best stages for you to rank on. Upload your <code>clothes_date</code> file. You can get this from the tool above or any other method of your choice, as long as the
-              file name ends with your account ID. You'll see how many
+              Find the best stages for you to rank on. Upload your <code>clothes_date</code> file. You can get this from the tool above or any other method of your choice. You'll see how many
               leaderboard points and places you could gain, and can download a
               CSV per mode listing every stage.
             </p>
