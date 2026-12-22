@@ -267,29 +267,25 @@ export function ToolsView() {
           <h3 className="about-section-title">Find potential ranks</h3>
           <div className="about-section-body">
             <p>
-              Find the best stages for you to rank on. Assumes perfect skill
-              use, max level Charm and Smile, and active Wishing Star and max
-              level 'Cloud Adventure' book for commissions. All scores are
-              rounded to the nearest 100 for display purposes. Due to the game
-              having a 1% randomiser for each attribute, even with perfect skill
-              use your final score may differ. Commission blacklists may be
-              incomplete or inaccurate.
-            </p>
-            <p>
-              Upload the <code>clothes_date</code> file from the tool above. Your
-              account ID is filled in from the file name. You'll see how many
-              leaderboard points and places you could gain, and can download a
-              CSV per mode listing every stage.
-            </p>
-            <p>
-              It can take up to a minute.
+              Find the best stages for you to rank on.
             </p>
             <ul>
+              <li>Assumes perfect skill use, max level Charm and Smile, and active Wishing Star and max level 'Cloud Adventure' book for commissions.</li>
+              <li>All scores are rounded to the nearest 100 for display purposes.</li>
+              <li>Due to the game having a 1% randomiser for each attribute, even with perfect skill use your final score may differ.</li>
+              <li>Commission blacklists may be incomplete or inaccurate.</li>
+              <li>It can take up to a minute to compute.</li>
               <li>
                 You can make up to <strong>5 requests every 20 minutes</strong>.
                 Failed requests count towards this limit.
               </li>
             </ul>
+            <p>
+              Upload your <code>clothes_date</code> file. You can get this from the tool above or any other method of your choice. Your
+              account ID is filled in from the file name. You'll see how many
+              leaderboard points and places you could gain, and can download a
+              CSV per mode listing every stage.
+            </p>
             <FindPotentialRanksForm />
           </div>
         </section>
