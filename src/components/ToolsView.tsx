@@ -252,8 +252,8 @@ export function ToolsView() {
           <div className="about-section-body">
             <p>
               Find the best stages for you to rank on. Upload your <code>clothes_date</code> file. You can get this from the tool above or any other method of your choice. You'll see how many
-              leaderboard points and places you could gain, and can download a
-              CSV per mode listing every stage.
+              leaderboard points and places you could gain, and be able to download
+              CSVs of the breakdowns of your story and commission stages.
             </p>
             <ul>
               <li>Assumes perfect skill use, max level Charm and Smile, and active Wishing Star and max level 'Cloud Adventure' book for commissions.</li>
